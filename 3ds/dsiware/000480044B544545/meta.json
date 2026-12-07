@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B544545",
+  "uid": "",
+  "name": "Tetris Party Live",
+  "formal_name": "Tetris Party Live",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "TWL-N-KTEE",
+  "platform_name": "Nintendo DSiWare",
+  "region": "US",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es"
+  ],
+  "rating_system": {
+    "name": "",
+    "age": ""
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Tetris Online, Inc."
+}

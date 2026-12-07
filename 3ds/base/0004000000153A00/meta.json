@@ -1,0 +1,43 @@
+{
+  "tid": "0004000000153A00",
+  "uid": "50010000017796",
+  "name": "Iron Combat - War in the Air",
+  "formal_name": "Iron Combat - War in the Air",
+  "description": null,
+  "release_date_on_eshop": "2013-12-04",
+  "product_code": "CTR-N-JRZP",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Teyon",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "tid": "0004000000166100",
+  "uid": "50010000028155",
+  "name": "DOOORS",
+  "formal_name": "DOOORS",
+  "description": "Distribution of this software ended at 18:00 on Thursday, April 6, 2017.<br>\n<br>----------------------------------------------<br>The goal of this game is to escape from a locked room.<br>To escape, you may need some intuitive inspiration, such as touching the screen, pressing a button, or sometimes even tilting your Nintendo 3DS.<br>Escape from the room with your wits and inspiration!",
+  "release_date_on_eshop": "2014-12-03",
+  "product_code": "CTR-N-KDRJ",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "US",
+  "genres": [
+    "Puzzle",
+    "Adventure"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "PUMO",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

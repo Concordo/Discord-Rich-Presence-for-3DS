@@ -1,0 +1,37 @@
+{
+  "tid": "0004000200064701",
+  "uid": "",
+  "name": "エースコンバット３Ｄ - クロスランブル(体験版)",
+  "formal_name": "エースコンバット３Ｄ - クロスランブル(体験版)",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-T-AC3J",
+  "platform_name": "Nintendo 3DS Download Only",
+  "region": "JP",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "en",
+    "ja",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "A"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "NAMCO BANDAI Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D"
+    ]
+  }
+}

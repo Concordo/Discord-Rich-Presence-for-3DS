@@ -1,0 +1,36 @@
+{
+  "tid": "0004000000108A00",
+  "uid": "50010000022517",
+  "name": "EDGE",
+  "formal_name": "EDGE",
+  "description": "Roll the cube to the goal with simple operations. Over 100 stages are filled with numerous tricks and traps, such as moving and falling blocks. The key is to collect prisms and clear the stage in a short time. Earn bonus time by balancing on the edge of the cube!",
+  "release_date_on_eshop": "2014-06-04",
+  "product_code": "CTR-N-JEGJ",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Puzzle",
+    "Training"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v1.1.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Two Tribes Publishing B.V.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

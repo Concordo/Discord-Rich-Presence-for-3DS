@@ -1,0 +1,41 @@
+{
+  "tid": "00040000000D1500",
+  "uid": "50010000017854",
+  "name": "LEGO Marvel Super Heroes\nUniverse In Peril",
+  "formal_name": "LEGO Marvel Super Heroes\nUniverse In Peril",
+  "description": "LEGO® Marvel™ Super Heroes:\nUniverse in Peril for Nintendo 3DS™\nfeatures an original story crossing the\nentire Marvel Universe. Players take\ncontrol of Iron Man, Spider-Man, the\nHulk, Captain America, Wolverine and\nmany more Marvel characters as they\nunite to stop Loki and a host of other\nMarvel villains from assembling a\nsuper-weapon capable of destroying\nthe world. Players will chase down\nCosmic Bricks as they travel across\nkey locations from the Marvel\nUniverse, such as Stark Tower,\nAsteroid M, a Hydra base and the\nX-Mansion.",
+  "release_date_on_eshop": "2013-11-21",
+  "product_code": "CTR-P-AL5P",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports StreetPass"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "nl"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Due to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n<br><br>\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "WB Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

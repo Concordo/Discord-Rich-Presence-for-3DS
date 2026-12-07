@@ -1,0 +1,35 @@
+{
+  "tid": "000400000013CB00",
+  "uid": "50010000025916",
+  "name": "FIFA 15",
+  "formal_name": "FIFA 15",
+  "description": null,
+  "release_date_on_eshop": "2014-09-26",
+  "product_code": "CTR-P-BFTD",
+  "platform_name": "Nintendo 3DS (tarjeta/descarga)",
+  "region": "EU",
+  "genres": [
+    "Sports",
+    "Simulation",
+    "Action"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports Local Play",
+    "Supports SpotPass",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "<br/>Due to the size of this game, it\nmay take longer to download the\ndigital version of this title when\ncompared to other Nintendo eShop\ngames. At the time of purchase you\ncan choose either \"Download Now\" to\nbegin to download the game\nimmediately or \"Download Later\" to\ndownload the game when the system\nenters \"sleep mode.\" You may need\nan additional compatible SD card or\nSDHC card with available space to\ndownload this software. Visit\nsupport.nintendo.com for information\nabout storage options. Sold\nseparately.",
+  "descriptors": [],
+  "publisher": "Electronic Arts Inc."
+}

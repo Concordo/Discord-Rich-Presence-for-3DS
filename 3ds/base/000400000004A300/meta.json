@@ -1,0 +1,39 @@
+{
+  "tid": "000400000004A300",
+  "uid": "50010000010362",
+  "name": "Petz Fantasy 3D",
+  "formal_name": "Petz Fantasy 3D",
+  "description": "Hatch magic eggs into adorable\nfantasy creatures.\n<br/><br/>\nNurture them and watch their magical\npowers grow in 3D!\n<br/><br/>\n-Care for your Pets and watch how\nthey react to you in 3D!\n<br/><br/>\n-Jump from one magical world to\nanother and play fun mini-games to\nteach them magical powers.",
+  "release_date_on_eshop": "2013-06-13",
+  "product_code": "CTR-P-APFP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Other"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "nl"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v1.0.0",
+  "disclaimer": "Due to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n<br><br>\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Ubisoft Entertainment",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

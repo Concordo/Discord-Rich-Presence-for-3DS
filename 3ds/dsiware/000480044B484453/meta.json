@@ -1,0 +1,28 @@
+{
+  "tid": "000480044B484453",
+  "uid": "50010000005265",
+  "name": "Camara Glamour",
+  "formal_name": "Camara Glamour",
+  "description": null,
+  "release_date_on_eshop": "2009-04-22",
+  "product_code": "TWL-N-KHDS",
+  "platform_name": "ニンテンドーDSiウェア",
+  "region": "ES",
+  "genres": [
+    "Otros"
+  ],
+  "features": [
+    "Comp. con el modo inalámbrico DS"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "任天堂"
+}

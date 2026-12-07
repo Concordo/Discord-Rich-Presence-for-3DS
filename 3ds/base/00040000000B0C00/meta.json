@@ -1,0 +1,43 @@
+{
+  "tid": "00040000000B0C00",
+  "uid": "50010000015934",
+  "name": "Funfair Party Games",
+  "formal_name": "Funfair Party Games",
+  "description": "Multiplayer-Spaß auf dem Jahrmarkt mit Bewegungssteuerung und elf tollen Attraktionen!<br><br>Spielen Sie mit Ihrem Mii Live-Multiplayer-Spiele oder meistern Sie alle Attraktionen im Einzelspielermodus und knacken Sie die internationalen Highscores.<br><br>Zusätzlich zu den klassischen Steuerungsoptionen können Sie Ihren Nintendo 3DS bewegen, um mit Ihrer Waffe auf Ziele zu zielen oder im Arcade-Modus den Kreis des heißen Drahtes zu steuern. Sie können auch Darts, Basketbälle und mehr werfen, indem Sie die realistische Bewegung mit dem Nintendo 3DS nachahmen.<br><br>Klingt verrückt? Das liegt daran, dass es so ist – und obendrein macht es jede Menge Spaß!<br><br>Diese Attraktionen warten auf Sie:<br>Ballonplatzung<br>Basketball<br>Kamelrennen<br>Entenfischen<br>Heißer Draht<br>Klauenkran<br>Ball-im-Glas<br>Hoher Stürmer<br>Kann niederschlagen<br>Schießbude<br>Ballrolle<br>\n<br><br>Merkmale:<br>Erleben Sie ein neues, absolut cooles Bewegungssteuerungssystem<br>2 Steuerungsoptionen: Arcade (Bewegungssteuerung) und Classic (mit Tasten und Stift)<br>4 Spielmodi: Einzelspieler, Mehrspieler – lokales Spiel, Internet oder Hot-Seat<br>für bis zu 4 Spieler",
+  "release_date_on_eshop": "2013-08-22",
+  "product_code": "CTR-N-AFNE",
+  "platform_name": "Nintendo 3DS Download Only",
+  "region": "DE",
+  "genres": [
+    "Esport",
+    "Arkade",
+    "Andere"
+  ],
+  "features": [
+    "Internet-Spiel wird unterstützt",
+    "3D-Darstellung wird verwendet",
+    "Lokales Spiel wird unterstützt",
+    "Mii",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "pt"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Zum Herunterladen dieser Software benötigen Sie möglicherweise eine zusätzliche kompatible SD-Karte oder SDHC-Karte mit freiem Speicherplatz. Besuchen Sie support.nintendo.com für Informationen zu Speicheroptionen. Separat erhältlich.",
+  "descriptors": [],
+  "publisher": "S.A.D. GmbH",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

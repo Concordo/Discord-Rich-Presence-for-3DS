@@ -1,0 +1,28 @@
+{
+  "tid": "000480044B484446",
+  "uid": "50010000005265",
+  "name": "Deco Photo",
+  "formal_name": "Deco Photo",
+  "description": null,
+  "release_date_on_eshop": "2009-04-22",
+  "product_code": "TWL-N-KHDF",
+  "platform_name": "ニンテンドーDSiウェア",
+  "region": "FR",
+  "genres": [
+    "Autre"
+  ],
+  "features": [
+    "Mode multijoueur sans fil DS"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "任天堂"
+}

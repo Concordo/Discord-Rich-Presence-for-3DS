@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B414D4B",
+  "uid": "50010000001022",
+  "name": "Jong-Ibihaeng-Gi",
+  "formal_name": "Jong-Ibihaeng-Gi",
+  "description": null,
+  "release_date_on_eshop": "2009-04-27",
+  "product_code": "TWL-N-KAMK",
+  "platform_name": "Nintendo DSiWare",
+  "region": "KR",
+  "genres": [
+    "액션",
+    "Multiplayer"
+  ],
+  "features": [],
+  "languages": [
+    "en",
+    "fr",
+    "es"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo"
+}

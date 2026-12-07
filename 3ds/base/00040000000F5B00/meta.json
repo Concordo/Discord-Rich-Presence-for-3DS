@@ -1,0 +1,41 @@
+{
+  "tid": "00040000000F5B00",
+  "uid": "50010000017615",
+  "name": "LEGO® Marvel™ Super Heroes:\nUniverse in Peril",
+  "formal_name": "LEGO® Marvel™ Super Heroes:\nUniverse in Peril",
+  "description": "Super héros LEGO® Marvel™ :\nUnivers en péril pour Nintendo 3DS™\nprésente une histoire originale traversant le\ntout l'univers Marvel. Les joueurs prennent\ncontrôle d'Iron Man, Spider-Man, le\nHulk, Captain America, Wolverine et\nbeaucoup plus de personnages Marvel alors qu'ils\nunissez-vous pour arrêter Loki et une foule d'autres\nMarvel méchants d'assembler un\nsuper-arme capable de détruire\nle monde. Les joueurs poursuivront\nBriques cosmiques alors qu'elles voyagent à travers\nlieux clés de Marvel\nUnivers, comme la Tour Stark,\nL'astéroïde M, une base Hydra et le\nX-Manoir.",
+  "release_date_on_eshop": "2013-10-31",
+  "product_code": "CTR-N-AL5E",
+  "platform_name": "Nintendo 3DS Retail/Download",
+  "region": "FR",
+  "genres": [
+    "Action",
+    "Aventure"
+  ],
+  "features": [
+    "Affichage 3D",
+    "StreetPass"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "pt"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "En raison de la taille de ce jeu, le téléchargement de la version numérique de ce titre peut prendre plus de temps que celui des autres jeux Nintendo eShop. Au moment de l'achat, vous pouvez choisir soit « Télécharger maintenant » pour commencer à télécharger le jeu immédiatement, soit \n« Télécharger plus tard » pour télécharger le jeu lorsque le système passe en « mode veille ».<br><br>Vous aurez peut-être besoin d'une carte SD ou SDHC compatible supplémentaire avec de l'espace disponible pour télécharger ce logiciel. Visitez support.nintendo.com pour plus d’informations sur les options de stockage. Vendu séparément.",
+  "descriptors": [
+    "Cartoon Violence"
+  ],
+  "publisher": "WB Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

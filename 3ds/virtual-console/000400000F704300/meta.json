@@ -1,0 +1,36 @@
+{
+  "tid": "000400000F704300",
+  "uid": "50010000041170",
+  "name": "Street Fighter™ Alpha 2",
+  "formal_name": "Street Fighter™ Alpha 2",
+  "description": "Street Fighter Alpha 2 explodes on-screen with lightning-fast gameplay and amazing innovations. Quick Move Reversals, Alpha Counters and the incredible Custom Combo System create a new standard for all games to fight by. Push your talents to the limit as you discover new hidden moves and reversals for every character. Neutralize opponent’s attacks with high and low Alpha Counters and execute incredible Custom Combos to create your own rapid-fire assault of attacks. All your favorite warriors are back for more! Previously hidden characters Dan, Akuma, and Bison are joined by five new fighters: Rolento, Gen, Sakura, and classic favorites Dhalsim and Zangief.",
+  "release_date_on_eshop": "2016-08-25",
+  "product_code": "KTR-N-UA2E",
+  "platform_name": "Super Nintendo",
+  "region": "US",
+  "genres": [
+    "Fighting"
+  ],
+  "features": [
+    "Enhanced for New 3DS"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "13"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Some features from the original game are not available in this version of the game.\n<br><br>\nYou may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Violence"
+  ],
+  "publisher": "CAPCOM",
+  "smdh": {
+    "flags": [
+      "New3DS",
+      "SaveData"
+    ]
+  }
+}

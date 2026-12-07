@@ -1,0 +1,41 @@
+{
+  "tid": "000400000006AA00",
+  "uid": "50010000012740",
+  "name": "3D Game Collection",
+  "formal_name": "3D Game Collection",
+  "description": "Endlich ist sie da: Die erste Spielesammlung für Nintendo 3DS im Nintendo eShop!<br><br>Spielen Sie eine Runde Sudoku, lösen Sie ein entspannendes Rätsel oder lassen Sie die Schiffe der anderen Spieler auf dem Meeresgrund versinken. Insgesamt 25 Spielarten in drei tollen Themenwelten sorgen für jede Menge Abwechslung und jede Menge Spaß.<br><br>Nehmen Sie die Herausforderung an und versuchen Sie, alle Trophäen zu sammeln. Aber seien Sie gewarnt – es wird nicht einfach! Jedes Spiel lernt und passt sich Ihren Fähigkeiten an!<br><br>Dies sind die Spieltypen:<br><br>4 in einer Reihe<br>Backgammon<br>Bingo<br>Kartensolitär<br>Dame<br>Brustbeweger-Manie<br>Chinesische Dame<br>Code-Cracker<br>Würfel fünf<br>Domino<br>Finden Sie Minen<br>Finden Sie Paare<br>Puzzle<br>Kakuro<br>Ludo<br>MahJongg<br>Spiel 3<br>Neun Männer Morris<br>Peg Solitaire",
+  "release_date_on_eshop": "2012-12-20",
+  "product_code": "CTR-N-AD3E",
+  "platform_name": "Nintendo 3DS Download Only",
+  "region": "DE",
+  "genres": [
+    "Brettspiel",
+    "Strategie",
+    "Puzzle",
+    "Arkade"
+  ],
+  "features": [
+    "3D-Darstellung wird verwendet"
+  ],
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Zum Herunterladen dieser Software benötigen Sie möglicherweise eine zusätzliche kompatible SD-Karte oder SDHC-Karte mit freiem Speicherplatz. Besuchen Sie support.nintendo.com für Informationen zu Speicheroptionen. Separat erhältlich.",
+  "descriptors": [
+    "Mild Fantasy Violence",
+    "Alcohol Reference"
+  ],
+  "publisher": "S.A.D. GmbH",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

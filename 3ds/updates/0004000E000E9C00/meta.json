@@ -1,0 +1,32 @@
+{
+  "tid": "0004000E000E9C00",
+  "uid": "50010000015433",
+  "name": "更新データ Ver. 1.7\nファンタジーライフ LINK! ",
+  "formal_name": "更新データ Ver. 1.7\nファンタジーライフ LINK! ",
+  "description": "ニンテンドー3DSソフト『ファンタジーライフ LINK!』の更新データです。各種不具合が解消されるほか、「追加アイテム」が購入できるようになります。なお、更新データをダウンロードすると、更新データをダウンロードしていない『ファンタジーライフ LINK!』とのマルチプレイができなくなりますのでご注意ください。",
+  "release_date_on_eshop": "2014-11-26",
+  "product_code": "CTR-U-BLKJ",
+  "platform_name": "更新データ",
+  "region": "JP",
+  "genres": [
+    "更新データ"
+  ],
+  "features": [],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "A"
+  },
+  "version": "v5.9.0",
+  "disclaimer": "ニンテンドー3DSソフト『ファンタジーライフ LINK!』の更新データです。\n<br>本データはダウンロード後、ニンテンドー3DSのHOMEメニューにアイコンが表示されません。\n<br>「本体設定」の「追加コンテンツ」に、本データが表示されますが、削除しないようにご注意ください。",
+  "descriptors": [],
+  "publisher": "LEVEL-5 Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

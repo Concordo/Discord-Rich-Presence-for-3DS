@@ -1,0 +1,42 @@
+{
+  "tid": "0004000000031D00",
+  "uid": "50010000000217",
+  "name": "Pilotwings Resort™",
+  "formal_name": "Pilotwings Resort™",
+  "description": "Pilotwings Resort on Nintendo 3DS\ntakes your Mii on 3D a tour around\nWuhu Island by hang glider, rocket\nbelt or plane! Ace objectives in\nMission Mode or relax with Free\nFlight Mode in this aerial sports game!",
+  "release_date_on_eshop": "2012-11-22",
+  "product_code": "CTR-N-AWAP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Simulation"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Mii"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Please use Parental Controls to restrict 3D access for children 6 and under.\n\nDue to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

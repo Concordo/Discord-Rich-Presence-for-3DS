@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B554245",
+  "uid": "",
+  "name": "Ubongo",
+  "formal_name": "Ubongo",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "TWL-N-KUBE",
+  "platform_name": "Nintendo DSiWare",
+  "region": "US",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es"
+  ],
+  "rating_system": {
+    "name": "",
+    "age": ""
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Korner Entertainment"
+}

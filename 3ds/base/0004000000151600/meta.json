@@ -1,0 +1,31 @@
+{
+  "tid": "0004000000151600",
+  "uid": "50010000027155",
+  "name": "ROCK LEE\nMANGA vol.6",
+  "formal_name": "ROCK LEE\nMANGA vol.6",
+  "description": "Toujours aussi survolté, l'intrépide et\nfougueux Rock Lee enchaîne les\naventures déjantées ! Cette fois, il\nembarquez avec l'équipe Kakashi pour\nune mission de reconnaissance dans\nune zone maritime pleine de mystères,\nmais voilà que leur boussole perd le\nNord, et elle n'est pas la seule !",
+  "release_date_on_eshop": "2014-10-30",
+  "product_code": "CTR-N-KR6F",
+  "platform_name": "Nintendo 3DS (téléchargement)",
+  "region": "FR",
+  "genres": [
+    "Autre"
+  ],
+  "features": [],
+  "languages": [
+    "fr"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Attention, ce produit est un manga numérique. Ce n'est pas un jeu.",
+  "descriptors": [],
+  "publisher": "KAZE",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "tid": "000400000007C800",
+  "uid": "50010000009911",
+  "name": "MARIO TENNIS™ OPEN",
+  "formal_name": "MARIO TENNIS™ OPEN",
+  "description": "MARIO TENNIS OPEN on\n<br>Nintendo 3DS offers players tactical\n<br>tennis with depth like never before!\n<br>Use buttons, the Touch Screen or new\n<br>gyro controls - perfect for beginners!\n<br>Play online against friends or\n<br>challengers from your region and work\n<br>your way up the leaderboard to\n<br>become champion. Exchange data with\n<br>other users via StreetPass and\n<br>customise your player with any coins\n<br>you win.",
+  "release_date_on_eshop": "2012-10-18",
+  "product_code": "CTR-N-AGAP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Sports"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports Local Play",
+    "Supports StreetPass",
+    "Supports Download Play",
+    "Mii",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Online Interactions Not Rated by the ESRB\n<br><br>\nDue to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n<br><br>\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

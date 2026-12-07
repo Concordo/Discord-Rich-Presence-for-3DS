@@ -1,0 +1,26 @@
+{
+  "tid": "000480044B47484F",
+  "uid": "50010000003602",
+  "name": "Game & Watch™\nHelmet",
+  "formal_name": "Game & Watch™\nHelmet",
+  "description": "Nintendo first began releasing the Game & Watch series in 1980. This collection of games was available on portable LCD devices, and each title featured a game and a clock. Each Game & Watch title features two modes of play: GAME A (normal difficulty) and GAME B (more advanced play). While some controls have been changed in the DSiWare version to better suit the Nintendo DSi system, the appearance of the game itself has not been altered.\n\nTools are falling from the sky! Help the worker at the construction site move from the building on the left to the office on the right while avoiding the hammers, wrenches, and pliers dropping from above. Earn five points for entering the office and one point for every three tools that hit the ground. Receive a mistake icon each time the worker gets hit with a falling tool; receive three mistake icons, and it’s game over!",
+  "release_date_on_eshop": "2010-04-05",
+  "product_code": "TWL-N-KGHO",
+  "platform_name": "Nintendo DSiWare",
+  "region": "US",
+  "genres": [
+    "Action"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo"
+}

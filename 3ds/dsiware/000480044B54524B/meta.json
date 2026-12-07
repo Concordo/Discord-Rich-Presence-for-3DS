@@ -1,0 +1,30 @@
+{
+  "tid": "000480044B54524B",
+  "uid": "50010000005585",
+  "name": "Simsimtalchul Geimjeonjip - Heungmijinjin Pyeon",
+  "formal_name": "Simsimtalchul Geimjeonjip - Heungmijinjin Pyeon",
+  "description": null,
+  "release_date_on_eshop": "2009-01-28",
+  "product_code": "TWL-N-KTRK",
+  "platform_name": "ニンテンドーDSiウェア",
+  "region": "KR",
+  "genres": [
+    "보드"
+  ],
+  "features": [
+    "DSダウンロードプレイ対応"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Simulated Gambling"
+  ],
+  "publisher": "Nintendo"
+}

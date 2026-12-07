@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B54414B",
+  "uid": "50010000003861",
+  "name": "G.G Sirijeu - D-Tank",
+  "formal_name": "G.G Sirijeu - D-Tank",
+  "description": null,
+  "release_date_on_eshop": "2011-03-21",
+  "product_code": "TWL-N-KTAK",
+  "platform_name": "Nintendo DSiWare",
+  "region": "KR",
+  "genres": [
+    "슈팅",
+    "액션"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Mild Cartoon Violence"
+  ],
+  "publisher": "Goodvision Corporation"
+}

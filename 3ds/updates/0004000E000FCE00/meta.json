@@ -1,0 +1,45 @@
+{
+  "tid": "0004000E000FCE00",
+  "uid": "50010000018414",
+  "name": "Hakuoki\nUpdate",
+  "formal_name": "Hakuoki: Memories of the\nShinsengumi Update",
+  "description": "Fixes an issue with Hakuoki Memories\nâ€“ game will no longer crash if the\nplayer has not created a save file prior\nto starting the additional content.",
+  "release_date_on_eshop": "2013-11-28",
+  "product_code": "CTR-U-AH9P",
+  "platform_name": "Update Data",
+  "region": "EU",
+  "genres": [
+    "Update Data"
+  ],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "16"
+  },
+  "version": "v1.1.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.\nVisit support.nintendo.com for information about storage options. Sold separately.\n",
+  "descriptors": [
+    "Blood",
+    "Strong Language",
+    "Suggestive Themes",
+    "Violence"
+  ],
+  "publisher": "Rising Star Games Ltd",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

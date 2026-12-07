@@ -1,0 +1,35 @@
+{
+  "tid": "000400000F701000",
+  "uid": "50010000039719",
+  "name": "The Legend of Zelda™:\nA Link to the Past",
+  "formal_name": "The Legend of Zelda™:\nA Link to the Past",
+  "description": "Return to an age of magic and heroes! When an evil magician named Agahnim begins kidnapping young maidens in Hyrule in a quest to break the imprisoning seal on Ganon, a young boy named Link is called upon to stop him. Link must venture into twisting mazes, dungeons, palaces and shadowy forests as he searches for the maidens and Princess Zelda. Traversing both Light and Dark Worlds, he must navigate eight dark dungeons, fighting evil enemies and huge bosses. Help our hero prevent Ganon and Agahnim from shattering Hyrule forever. Whether you are a young knight, a heroine-in-training or a seasoned warrior, The Legend of Zelda: A Link to the Past will delight!",
+  "release_date_on_eshop": "2016-04-14",
+  "product_code": "KTR-N-UABE",
+  "platform_name": "Super Nintendo",
+  "region": "US",
+  "genres": [
+    "Adventure",
+    "Action"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.\nVisit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Mild Violence"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "New3DS",
+      "SaveData"
+    ]
+  }
+}

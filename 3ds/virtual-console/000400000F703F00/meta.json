@@ -1,0 +1,38 @@
+{
+  "tid": "000400000F703F00",
+  "uid": "50010000040995",
+  "name": "Final Fight",
+  "formal_name": "Final Fight",
+  "description": "Enjoy unmatched beat 'em up action in this arcade classic and discover just who is behind the Mad Gear Gang in what may be Metro City's final fight.\n\nJessica had it all--She was the daughter of former wrestling star and mayor of Metro City, Mike Haggar, and girlfriend to Cody Travers, one of the coolest and toughest boys around. But now she has been mysteriously kidnapped!\n\nTake to the streets with either Haggar or Cody and fight your way across town deep into the turf of the Mad Gear Gang. As you cross the town, fight with all your strength to save the one you love!",
+  "release_date_on_eshop": "2016-07-14",
+  "product_code": "KTR-N-UAYE",
+  "platform_name": "Super Nintendo",
+  "region": "US",
+  "genres": [
+    "Fighting",
+    "Action",
+    "Arcade"
+  ],
+  "features": [
+    "Enhanced for New 3DS"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.\nVisit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Violence"
+  ],
+  "publisher": "CAPCOM",
+  "smdh": {
+    "flags": [
+      "New3DS",
+      "SaveData"
+    ]
+  }
+}

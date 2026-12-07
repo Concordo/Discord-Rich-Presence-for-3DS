@@ -1,0 +1,41 @@
+{
+  "tid": "00040000000AF700",
+  "uid": "50010000014577",
+  "name": "LEGO®  Legends of CHIMA:\nLaval's Journey",
+  "formal_name": "LEGO®  Legends of CHIMA:\nLaval's Journey",
+  "description": "The balance of Chima rests in your\nhands!\n<br/><br/>\nJoin Laval the Lion and his allies in\nan all-new adventure to defend the\nLand of Chima\n<br/><br/>\nUnleash the power of CHI\n<br/><br/>\nBattle fierce enemies\n<br/><br/>\nPlay with over 60 characters\n",
+  "release_date_on_eshop": "2013-06-20",
+  "product_code": "CTR-P-APRP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports StreetPass"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "nl"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v2.2.0",
+  "disclaimer": "Title: LEGO Legends of Chima: Laval’s Journey\nCompany name: Nintendo Korea Co., Ltd.\nUsage level: All users (violence)\nClassification number: CC-NV-131113-011\nClassification date: 2013.11.13.\nProduction/distribution business report number: Gebae No. 2012-10",
+  "descriptors": [],
+  "publisher": "WB Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

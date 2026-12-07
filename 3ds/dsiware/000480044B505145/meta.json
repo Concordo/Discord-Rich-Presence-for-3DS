@@ -1,0 +1,28 @@
+{
+  "tid": "000480044B505145",
+  "uid": "50010000005535",
+  "name": "Picdun - GO Series",
+  "formal_name": "Picdun - GO Series",
+  "description": null,
+  "release_date_on_eshop": "2010-09-01",
+  "product_code": "TWL-N-KPQE",
+  "platform_name": "ニンテンドーDSiウェア",
+  "region": "US",
+  "genres": [
+    "RPG",
+    "Action",
+    "Puzzle"
+  ],
+  "features": [],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v1.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "インテンス"
+}

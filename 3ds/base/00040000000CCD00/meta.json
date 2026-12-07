@@ -1,0 +1,34 @@
+{
+  "tid": "00040000000CCD00",
+  "uid": "50010000017853",
+  "name": "YouTube",
+  "formal_name": "YouTube",
+  "description": "Distribution of this software ended at 1:00 on Tuesday, September 3, 2019.<br>\n<br>----------------------------------------------<br>Founded in February 2005, YouTube is where billions of people discover, watch, and share original videos. YouTube provides a forum for people around the world to connect, exchange information, and influence each other.<br>A distribution platform for original content creators and advertisers.",
+  "release_date_on_eshop": "2013-12-10",
+  "product_code": "CTR-N-JYTJ",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "EU",
+  "genres": [
+    "Other"
+  ],
+  "features": [
+    "Supports Internet Play",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v2.2.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "YouTube Inc.",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "tid": "000400000006D100",
+  "uid": "50010000014553",
+  "name": "Luxor",
+  "formal_name": "Luxor",
+  "description": "The mysterious goddess, Isis, has\nenlisted you to battle Set and his evil\nminions. The challenge will not be an\neasy one. Use your mystical winged\nscarab to shoot magical spheres and\ndestroy the approaching colored\nspheres by making matches of three or\nmore. Stop them all before they can\nreach the pyramids at the ends of the\npaths... or all of Egypt is doomed!",
+  "release_date_on_eshop": "2013-06-20",
+  "product_code": "CTR-P-ALXP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Arcade",
+    "Action"
+  ],
+  "features": [],
+  "languages": [
+    "en",
+    "fr",
+    "de",
+    "nl"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "MSL",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

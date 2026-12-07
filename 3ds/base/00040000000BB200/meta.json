@@ -1,0 +1,42 @@
+{
+  "tid": "00040000000BB200",
+  "uid": "50010000012586",
+  "name": "Dress To Play: Cute Witches!",
+  "formal_name": "Dress To Play: Cute Witches!",
+  "description": "In Dress To Play: Cute Witches! dress\nto play and play to dress!\n<br /><br/>\nMake a little witch and design her\noutfit in the dressing room. When you\nfinish, get ready to set off on an\nadventure as your character flies away\non her broomstick to a peaceful world\ninhabited by fantasy characters.\n<br /><br/>\nThe more you play, the more rewards\nand gifts you'll receive. You’ll also\nearn more items of clothing to dress\nyour little witches in!",
+  "release_date_on_eshop": "2012-11-22",
+  "product_code": "CTR-N-JDPP",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Adventure",
+    "Action",
+    "Arcade",
+    "Other"
+  ],
+  "features": [
+    "WIFI",
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "EnjoyUp Games",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

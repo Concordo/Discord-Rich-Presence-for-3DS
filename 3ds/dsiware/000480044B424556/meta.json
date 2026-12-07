@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B424556",
+  "uid": "50010000004926",
+  "name": "Bejeweled Twist",
+  "formal_name": "Bejeweled Twist",
+  "description": null,
+  "release_date_on_eshop": "2010-12-22",
+  "product_code": "TWL-N-KBEV",
+  "platform_name": "ニンテンドーDSiウェア",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Puzzle"
+  ],
+  "features": [
+    "Supports DS Wireless Play"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "スクウェア・エニックス"
+}

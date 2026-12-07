@@ -1,0 +1,44 @@
+{
+  "tid": "0004000000068300",
+  "uid": "50010000010988",
+  "name": "とびだすプリクラ☆ - キラデコレボリューション",
+  "formal_name": "とびだすプリクラ☆ - キラデコレボリューション",
+  "description": "楽しんでカスタマイズしてください\n自分のユニークな写真を見つけて、どこにあるかを確認してください\nあなたの想像力があなたを導きます！<br>\n<br>Sparkle Snapshots 3D を使用すると、\nあなたのカメラにとても満足しています\nニンテンドー3DSシステム。あなたのを飾ります\nフレーム、背景付きの写真、\nスタンプや自分の落書きなど、\n作成した作品を友達と共有する\nワイヤレスで！ （注意：写真は撮影したものです）\nこのソフトでは表示されません\n3D。)<br>\n<br>セルフタイマーがあるので、\n自分自身を簡単に写真の中に入れます。あなた\nスパークルにも接続可能\nSnapShop で新しいコンテンツを購入する\nそれはきっとあなたの心に火をつけるでしょう\n想像力！",
+  "release_date_on_eshop": "2013-04-10",
+  "product_code": "CTR-N-JCVJ",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "JP",
+  "genres": [
+    "Lifestyle"
+  ],
+  "features": [
+    "3D映像対応",
+    "いつの間に通信対応",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "A"
+  },
+  "version": "v0.2.1",
+  "disclaimer": "このソフトウェアをダウンロードするには、追加の互換性のある SD カードまたは空き容量のある SDHC カードが必要になる場合があります。ストレージ オプションの詳細については、support.nintendo.com にアクセスしてください。別売りです。<br><br>ゲーム内コンテンツは、保存されたアカウント資金を使用して購入できます。",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

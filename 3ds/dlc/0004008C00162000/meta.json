@@ -1,0 +1,37 @@
+{
+  "tid": "0004008C00162000",
+  "uid": "50010000011772",
+  "name": "PROJECT X ZONE",
+  "formal_name": "PROJECT X ZONE",
+  "description": "カプコン、セガ、バンダイナムコゲームスの3社による史上最大のクロスオーバーが実現!!\n<br>25作品以上から人気キャラクターが集結するシミュレーションRPGがニンテンドー3DSに登場する。\n<br>独自のバトルシステム「クロス･アクティブ･バトル」では、5人以上のキャラクターによる迫力ある同時攻撃を繰り出すことも可能。",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-P-AXXJ",
+  "platform_name": "ニンテンドー3DSカードソフト",
+  "region": "EU",
+  "genres": [
+    "Simulation",
+    "RPG"
+  ],
+  "features": [
+    "Supports Online Play",
+    "Displays 3D Visuals",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "12"
+  },
+  "version": "v0.1.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "BANDAI NAMCO Entertainment",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

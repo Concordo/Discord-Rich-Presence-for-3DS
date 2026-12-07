@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B344456",
+  "uid": "",
+  "name": "Sudoku",
+  "formal_name": "Sudoku",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "TWL-N-K4DV",
+  "platform_name": "Nintendo DSiWare",
+  "region": "EU",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es"
+  ],
+  "rating_system": {
+    "name": "",
+    "age": ""
+  },
+  "version": "v1.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Electronic Arts Inc."
+}

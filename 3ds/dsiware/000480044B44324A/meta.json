@@ -1,0 +1,32 @@
+{
+  "tid": "000480044B44324A",
+  "uid": "50010000000590",
+  "name": "れんあいへんさち★ナビ",
+  "formal_name": "れんあいへんさち★ナビ",
+  "description": null,
+  "release_date_on_eshop": "2010-06-28",
+  "product_code": "TWL-N-KD2J",
+  "platform_name": "Nintendo DSiWare",
+  "region": "JP",
+  "genres": [
+    "アドベンチャー",
+    "シミュレーション",
+    "その他"
+  ],
+  "features": [],
+  "languages": [
+    "en",
+    "fr",
+    "es"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "13"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Mild Suggestive Themes"
+  ],
+  "publisher": "Gameloft"
+}

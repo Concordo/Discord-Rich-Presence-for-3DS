@@ -1,0 +1,34 @@
+{
+  "tid": "00040000000D3E00",
+  "uid": "50010000018953",
+  "name": "Mario Tennis™",
+  "formal_name": "Mario Tennis™",
+  "description": "The Game Boy™ Color version of\nMario Tennis is a winning mix of court\naction and RPG. Train your character\nfrom novice to pro as you rise through\nthe ranks of the Royal Tennis\nAcademy, before taking on the\nchampion himself: Mario!\n<br/><br/>\nBuild up your skills in Mario Tour\ncareer mode, jump right into the\naction with exhibition matches and\nrelax with minigames while playing as\nLuigi, Donkey Kong and more. There\nis even a dictionary to help you brush\nup on your tennis terminology!",
+  "release_date_on_eshop": "2014-01-02",
+  "product_code": "CTR-N-QAWP",
+  "platform_name": "Game Boy Color",
+  "region": "EU",
+  "genres": [
+    "Sports"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

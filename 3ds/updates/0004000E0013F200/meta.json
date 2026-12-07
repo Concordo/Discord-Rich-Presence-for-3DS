@@ -1,0 +1,31 @@
+{
+  "tid": "0004000E0013F200",
+  "uid": "",
+  "name": "ブキガミ 斬撃ランガン編",
+  "formal_name": "ブキガミ 斬撃ランガン編",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-U-KBGJ",
+  "platform_name": "更新データ",
+  "region": "JP",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "A"
+  },
+  "version": "v1.1.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "TAKARATOMY A.R.T.S",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

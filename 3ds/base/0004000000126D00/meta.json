@@ -1,0 +1,40 @@
+{
+  "tid": "0004000000126D00",
+  "uid": "",
+  "name": "Adventure Time - The Secret of the Nameless Kingdom",
+  "formal_name": "Adventure Time - The Secret of the Nameless Kingdom",
+  "description": null,
+  "release_date_on_eshop": "2016-12-15",
+  "product_code": "CTR-P-AVTE",
+  "platform_name": "Nintendo 3DS Retail/Download",
+  "region": "US",
+  "genres": [
+    "Adventure",
+    "Action"
+  ],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "This software does not support 3D display.",
+  "descriptors": [],
+  "publisher": "Little Orbit®",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

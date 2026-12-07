@@ -1,0 +1,31 @@
+{
+  "tid": "000480044B425A4B",
+  "uid": "50010000001642",
+  "name": "Beulleibeullu - Baeteul x Baeteul",
+  "formal_name": "Beulleibeullu - Baeteul x Baeteul",
+  "description": null,
+  "release_date_on_eshop": "2010-08-02",
+  "product_code": "TWL-N-KBZK",
+  "platform_name": "Nintendo DSiWare",
+  "region": "KR",
+  "genres": [
+    "액션",
+    "격투"
+  ],
+  "features": [
+    "DSワイヤレスプレイ対応"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Cartoon Violence"
+  ],
+  "publisher": "Aksys Games"
+}

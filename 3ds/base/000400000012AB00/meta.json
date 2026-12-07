@@ -1,0 +1,39 @@
+{
+  "tid": "000400000012AB00",
+  "uid": "50010000027375",
+  "name": "LEGO® Batman™ 3:\nBeyond Gotham",
+  "formal_name": "LEGO® Batman™ 3:\nBeyond Gotham",
+  "description": "El LEGO Batman más vendido\nLa franquicia de videojuegos regresa en un\nfuera de este mundo, lleno de acción\naventura! En LEGO Batman™ 3:\nMás allá de Gotham, el cruzado enmascarado\nune fuerzas con los superhéroes de\nel universo DC Comics y despega\nal espacio exterior para detener el mal\nBrainiac de destruir la Tierra. Usando\nel poder de los anillos de linterna,\nBrainiac reduce mundos para agregarlos al suyo\ncolección retorcida de ciudades en miniatura\nde todo el universo. Ahora el\nlos mejores superhéroes y los más\nLos villanos astutos deben unirse y\nviaje a diferentes mundos de linternas para\nrecoge los anillos de linterna y detente\nBrainiac antes de que sea demasiado tarde.",
+  "release_date_on_eshop": "2014-11-11",
+  "product_code": "CTR-N-BTME",
+  "platform_name": "Nintendo 3DS Retail/Download",
+  "region": "ES",
+  "genres": [
+    "Acción",
+    "Aventura"
+  ],
+  "features": [
+    "Con imágenes 3D"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "La descarga de la versión digital de este juego puede llevar más tiempo en comparación con otros juegos de Nintendo eShop. Al momento de la compra, puedes elegir entre \"Descargar ahora\" para descargar el juego inmediatamente o \"Descargar más tarde\" para descargar el juego cuando la consola entre en modo de reposo.<br><br>Para descargar este software, es posible que necesite una tarjeta SD o una tarjeta SDHC compatible adicional (se vende por separado) con espacio libre. Visita support.nintendo.com para obtener información sobre las opciones de almacenamiento.",
+  "descriptors": [
+    "Cartoon Violence"
+  ],
+  "publisher": "WB Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

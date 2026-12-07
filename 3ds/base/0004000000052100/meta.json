@@ -1,0 +1,39 @@
+{
+  "tid": "0004000000052100",
+  "uid": "50010000009481",
+  "name": "Fun! Fun! Minigolf TOUCH!",
+  "formal_name": "Fun! Fun! Minigolf TOUCH!",
+  "description": "Play minigolf with your Mii and\nmaster new cups and trick shot\nchallenges in beautiful environments.<br>\n<br>\nThe perfect touch controls make for a\nfun and rewarding putting experience.\nCustomise your Mii to add a personal\ntouch to your game. Play 81 holes\nspread across America, Asia and\nEurope. Enjoy exotic locations all\nover the world. Earn coins and spend\nthem on flight tickets, trick shot\nqualifications, luxury equipment and\nmuch more.<br>\n<br>\nFUN! FUN! Minigolf TOUCH! is the\nultimate minigolf game for everyone.",
+  "release_date_on_eshop": "2012-03-08",
+  "product_code": "CTR-N-JF2P",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Sports",
+    "Arcade",
+    "Other"
+  ],
+  "features": [
+    "Mii"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.\nVisit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Shin'en Multimedia",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

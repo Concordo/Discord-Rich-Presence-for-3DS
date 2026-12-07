@@ -1,0 +1,34 @@
+{
+  "tid": "0004000000070A00",
+  "uid": "50010000007313",
+  "name": "Zelda II: The Adventure of Link",
+  "formal_name": "Zelda II: The Adventure of Link",
+  "description": "This direct sequel to the original The\nLegend of Zelda™ is famed for taking\nthe series in a new direction, while\nalso introducing elements that would\nbecome standard in future Zelda\ngames.<br>\n<br>\nIn Zelda II: The Adventure of Link,\nLink must seek the Triforce of Courage\nand awaken Princess Zelda from a\nsleeping spell. Meanwhile, Ganon’s\nminions are trying to resurrect their\nmaster.<br>\n<br>\nZelda II uses a side-scrolling view\nand overworld map, and features\nrole-playing aspects that are unique\nto the series.",
+  "release_date_on_eshop": "2012-09-13",
+  "product_code": "CTR-N-TANP",
+  "platform_name": "NES",
+  "region": "EU",
+  "genres": [
+    "RPG",
+    "Adventure"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v1.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Mild Fantasy Violence"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

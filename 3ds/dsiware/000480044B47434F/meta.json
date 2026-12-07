@@ -1,0 +1,26 @@
+{
+  "tid": "000480044B47434F",
+  "uid": "50010000003521",
+  "name": "Game & Watch™\nChef",
+  "formal_name": "Game & Watch™\nChef",
+  "description": "Nintendo first began releasing the Game & Watch series in 1980. This collection of games was available on portable LCD devices, and each title featured a game and a clock. Each Game & Watch title features two modes of play: GAME A (normal difficulty) and GAME B (more advanced play). While some controls have been changed in the DSiWare version to better suit the Nintendo DSi system, the appearance of the game itself has not been altered.\n\nMove the chef to catch and flip the falling ingredients before they can hit the floor! Contend with three ingredients in GAME A and four in GAME B. Earn one point for every ingredient the chef successfully flips into the air, or a mistake icon each time you drop an ingredient. Receive three mistake icons, and it’s game over!",
+  "release_date_on_eshop": "2010-03-22",
+  "product_code": "TWL-N-KGCO",
+  "platform_name": "Nintendo DSiWare",
+  "region": "US",
+  "genres": [
+    "Action"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo"
+}

@@ -1,0 +1,42 @@
+{
+  "tid": "00040000001D1500",
+  "uid": "50010000047195",
+  "name": "Mario & Luigi: Bowser’s Inside \nStory + Bowser Jr.’s Journey",
+  "formal_name": "Mario & Luigi: Bowser’s Inside \n<br>Story + Bowser Jr.’s Journey",
+  "description": "Nintendo DS classic, Mario & Luigi: Bowser’s Inside Story, is back for more gut-busting adventures in Mario & Luigi: Bowser’s Inside Story + Bowser Jr.’s Journey.\n<br>\n<br>Mario and Luigi have been tasked with finding a cure for the blorbs, a disease threatening all life in the Mushroom Kingdom. But, thanks to Fawful, both brothers have been devoured by Bowser!\n<br>\n<br>And so, their journey takes them deep into the belly of the beast, leaving Bowser to scour the kingdom for the cure. The only way forward is to change between the Bros. and Bowser.\n<br>\n<br>The big bad will even beef up for monstrous boss battles fit for a king! Take ‘em down in this action-packed RPG, and find out what happens behind the scenes in the untold story of Bowser Jr.",
+  "release_date_on_eshop": "2019-01-25",
+  "product_code": "CTR-P-A3RP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Adventure",
+    "RPG",
+    "Action"
+  ],
+  "features": [
+    "amiibo"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Game in 2D.<br><br>Due to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or<br>“Download Later” to download the game when the system enters “Sleep Mode.”<br><br>You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.<br><br>amiibo™ compatible game (software update may be required). Wii U and New Nintendo 3DS™ XL systems have built-in amiibo support; other systems in the Nintendo 3DS family require a peripheral device (available 2015; sold separately). Compatibility and functionality of amiibo figures may vary per game. Visit http://www.nintendo.com/amiibo/compatibility/ for specific details on how each amiibo works. amiibo sold separately.",
+  "descriptors": [
+    "Comic Mischief",
+    "Mild Cartoon Violence"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

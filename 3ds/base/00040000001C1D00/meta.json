@@ -1,0 +1,42 @@
+{
+  "tid": "00040000001C1D00",
+  "uid": "50010000045416",
+  "name": "Sushi Striker™:\nThe Way of Sushido",
+  "formal_name": "Sushi Striker™:\n<br>The Way of Sushido",
+  "description": "The ultimate food fight!\n<br>\n<br>In the fast-paced world of conveyor-belt sushi fighting, match coloured plates of sushi to hurl tall stacks of plates at your opponent. The more matches you make, the taller the plate stack and the stronger your attacks will be.\n<br>\n<br>Defend your homeland from invading enemies in this puzzling action game so more people can enjoy delicious sushi in peace. May the best sushi striker reign supreme!\n<br>\n<br>Supports 2 Players online and 2 Players via Local Play",
+  "release_date_on_eshop": "2018-06-08",
+  "product_code": "CTR-P-AFWP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Puzzle"
+  ],
+  "features": [
+    "Supports Internet Play",
+    "Supports Local Play",
+    "Supports SpotPass",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "nl"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Additional games and systems required for multiplayer mode. Sold separately.\n<br><br>\nDue to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or<br>“Download Later” to download the game when the system enters “Sleep Mode.”\n<br><br>\nYou may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

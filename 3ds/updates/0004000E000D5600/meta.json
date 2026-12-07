@@ -1,0 +1,32 @@
+{
+  "tid": "0004000E000D5600",
+  "uid": "50010000024879",
+  "name": "Nintendo 3DS™ Guide: Louvre\n(French Version) Update",
+  "formal_name": "Nintendo 3DS™ Guide: Louvre\n(French Version) Update",
+  "description": "Une mise à jour pour «Nintendo 3DS\nGuide: Louvre» est désormais\ndisponible sur le Nintendo eShop.\n<br/><br/>\nIl est conseillé aux détenteurs d’un\nexemplaire de «Nintendo 3DS Guide:\nLouvre» de télécharger la mise à jour.\n<br/><br/>\nPour effectuer la mise à jour, veuillez\nlancer le logiciel en vous assurant que\nvotre console Nintendo 3DS ou 2DS\nest connectée à Internet. Puis, depuis\nl'écran des Paramètres d'affichages\naccessible depuis l'écran titre,\nchoisissez \"Mise à jour du guide\".\n<br/><br/>\nCette dernière permettra d’actualiser\nle logiciel à la version 1.1. et\napportera les corrections suivantes :\n<br/><br/>\n* Modification de l'emplacement des\nexpositions après la restauration de la\ndéesse de la Victoire de Samothrace.\n<br/><br/>\n* Active le parcours Chefs-d'œuvre\ndans le mode Au musée.\n<br/><br/>\n* Ajoute de nouvelles expositions\naprès l'ouverture de l'aile Sully.\n<br/><br/>\n* D'autres ajustements ont\négalement été apportés pour améliorer\nl'expérience globale.\n<br/><br/>\nNous sommes sincèrement désolés\npour les désagréments occasionnés et\nvous recommandons de télécharger\ncette mise à jour afin de garantir une\nexpérience de jeu agréable.",
+  "release_date_on_eshop": "2014-08-08",
+  "product_code": "CTR-U-AL8F",
+  "platform_name": "Update Data",
+  "region": "FR",
+  "genres": [
+    "Données de mise à jour"
+  ],
+  "features": [],
+  "languages": [
+    "fr"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v1.3.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "tid": "000400000F70A700",
+  "uid": "50010000042535",
+  "name": "Super Destronaut 3D",
+  "formal_name": "Super Destronaut 3D",
+  "description": "Fight against waves of invaders in this arcade space shooter and collect power-ups to increase your fire power. Try to beat your high-score in Classic or Time Attack mode. If you like classic arcade shooters then you will love Super Destronaut 3D.",
+  "release_date_on_eshop": "2017-03-30",
+  "product_code": "KTR-N-CD3P",
+  "platform_name": "New 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Arcade",
+    "Shooter",
+    "Action",
+    "Other"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Mild Fantasy Violence"
+  ],
+  "publisher": "Petite Games",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "New3DS",
+      "SaveData"
+    ]
+  }
+}

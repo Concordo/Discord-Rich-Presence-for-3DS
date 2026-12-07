@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B513956",
+  "uid": "",
+  "name": "Zelda Four Swords - Anniversary Edition",
+  "formal_name": "Zelda Four Swords - Anniversary Edition",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "TWL-N-KQ9V",
+  "platform_name": "Nintendo DSiWare",
+  "region": "EU",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es"
+  ],
+  "rating_system": {
+    "name": "",
+    "age": ""
+  },
+  "version": "v0.1.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo"
+}

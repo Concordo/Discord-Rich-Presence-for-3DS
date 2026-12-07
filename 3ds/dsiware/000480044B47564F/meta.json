@@ -1,0 +1,28 @@
+{
+  "tid": "000480044B47564F",
+  "uid": "50010000003921",
+  "name": "Game & Watch™\nVermin",
+  "formal_name": "Game & Watch™\nVermin",
+  "description": "Nintendo first began releasing the Game & Watch series in 1980. This collection of games was available on portable LCD devices, and each title featured a game and a clock. Each Game & Watch title features two modes of play: GAME A (normal difficulty) and GAME B (more advanced play). While some controls have been changed in the DSiWare version to better suit the Nintendo DSi system, the appearance of the game itself has not been altered.\n\nTime to clean up the neighborhood! Move the player to the left and the right, and hit the moles that pop out of holes in the ground. Moles appear from four holes in GAME A and from five holes in GAME B. The moles in GAME B move faster than those in GAME A, and they also appear more frequently. Earn one point for each mole hit, or receive a mistake icon for each missed hit. Receive three mistake icons, and it’s game over!",
+  "release_date_on_eshop": "2010-04-05",
+  "product_code": "TWL-N-KGVO",
+  "platform_name": "Nintendo DSiWare",
+  "region": "US",
+  "genres": [
+    "Action"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Comic Mischief"
+  ],
+  "publisher": "Nintendo"
+}

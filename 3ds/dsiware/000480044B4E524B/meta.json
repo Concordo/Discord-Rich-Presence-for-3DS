@@ -1,0 +1,28 @@
+{
+  "tid": "000480044B4E524B",
+  "uid": "50010000003284",
+  "name": "Jamkkan! Ganpyeon! Dunoe Teureining",
+  "formal_name": "Jamkkan! Ganpyeon! Dunoe Teureining",
+  "description": null,
+  "release_date_on_eshop": "2009-08-10",
+  "product_code": "TWL-N-KNRK",
+  "platform_name": "Nintendo DSiWare",
+  "region": "KR",
+  "genres": [
+    "기타"
+  ],
+  "features": [],
+  "languages": [
+    "en",
+    "fr",
+    "es"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo"
+}

@@ -1,0 +1,34 @@
+{
+  "tid": "0004000000157200",
+  "uid": "50010000028775",
+  "name": "Sumico",
+  "formal_name": "Sumico",
+  "description": "In Sumico you match numbers and\noperators to make sums that equal the\ntarget numbers. Sumico offers an\n82-level Campaign and an Endless\nMode. So, a lot of brain wrenching\nnumbers and operators are waiting for\nyou. Have fun!",
+  "release_date_on_eshop": "2014-12-18",
+  "product_code": "CTR-N-KSMP",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Puzzle",
+    "Board Game"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an external hard drive to download this software. Sold separately. Visit support.nintendo.com for information about storage options.",
+  "descriptors": [
+    "No Descriptors"
+  ],
+  "publisher": "Engine Software",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "tid": "00040000000EC400",
+  "uid": "50010000017393",
+  "name": "The Legend of Zelda™:\nA Link Between Worlds",
+  "formal_name": "The Legend of Zelda™:\n<br>A Link Between Worlds",
+  "description": "The Legend of Zelda: A Link Between\n<br>Worlds follows on from the story of\n<br>the 1991 Super NES instalment,\n<br>telling a new story in the kingdom of\n<br>Hyrule. The 3D visuals of\n<br>Nintendo 3DS bring a new layer of\n<br>depth to the game world, allowing\n<br>you to experience heights like never\n<br>before. It might once have been\n<br>difficult to tell the difference between\n<br>floor levels, but they are now quite\n<br>clear, lending more realism to the\n<br>battles and dungeon exploration!",
+  "release_date_on_eshop": "2013-11-22",
+  "product_code": "CTR-P-BZLP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports StreetPass"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Due to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n<br>“Download Later” to download the game when the system enters “sleep mode.”\n<br>\n<br>You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

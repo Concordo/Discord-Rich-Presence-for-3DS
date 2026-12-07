@@ -1,0 +1,45 @@
+{
+  "tid": "00040000000EC900",
+  "uid": "50010000014077",
+  "name": "The Legend of Zelda™: 3D Trailer",
+  "formal_name": "The Legend of Zelda™: 3D Trailer",
+  "description": "",
+  "release_date_on_eshop": "2013-04-17",
+  "product_code": "CTR-N-SPCP",
+  "platform_name": "Downloadable Video",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Video"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Visit www.esrb.org for rating information."
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D"
+    ]
+  }
+}

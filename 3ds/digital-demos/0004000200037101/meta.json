@@ -1,0 +1,37 @@
+{
+  "tid": "0004000200037101",
+  "uid": "",
+  "name": "CRUSH™3D (Demo Version)",
+  "formal_name": "CRUSH™3D (Demo Version)",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-T-ACRE",
+  "platform_name": "Nintendo 3DS Download Only",
+  "region": "US",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "SEGA",
+  "smdh": {
+    "flags": [
+      "Allow3D"
+    ]
+  }
+}

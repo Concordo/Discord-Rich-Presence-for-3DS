@@ -1,0 +1,27 @@
+{
+  "tid": "000480044B353445",
+  "uid": "50010000004941",
+  "name": "Anne's Doll Studio - Gothic Collection",
+  "formal_name": "Anne's Doll Studio - Gothic Collection",
+  "description": null,
+  "release_date_on_eshop": "2010-04-28",
+  "product_code": "TWL-N-K54E",
+  "platform_name": "ニンテンドーDSiウェア",
+  "region": "US",
+  "genres": [
+    "Simulation",
+    "Other"
+  ],
+  "features": [],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.2.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "スターフィッシュ･エスディ"
+}

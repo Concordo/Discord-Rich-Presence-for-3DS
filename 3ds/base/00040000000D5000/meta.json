@@ -1,0 +1,34 @@
+{
+  "tid": "00040000000D5000",
+  "uid": "50010000010380",
+  "name": "HEAVY FIRE THE CHOSEN FEW",
+  "formal_name": "HEAVY FIRE THE CHOSEN FEW",
+  "description": "HEAVY FIRE THE CHOSEN FEW is a rail gun shooting game set in modern-day South America and Africa. The work, which has been highly praised in the United States for its high-quality images and simple operability, has finally landed in Japan.<br>\n<br>Players take on the role of a U.S. Marine who participates in operations to wipe out guerrillas in the jungles of South America and the deserts of Africa. The operability is very simple and easy to understand, and it can be enjoyed by a wide range of users, from beginners to those who are good at shooting games.",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-P-AHVJ",
+  "platform_name": "ニンテンドー3DSカードソフト",
+  "region": "EU",
+  "genres": [
+    "Shooter"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "15"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "GSP",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

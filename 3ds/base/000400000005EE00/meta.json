@@ -1,0 +1,44 @@
+{
+  "tid": "000400000005EE00",
+  "uid": "50010000008009",
+  "name": "Resident Evil™ Revelations",
+  "formal_name": "Resident Evil™ Revelations",
+  "description": "Resident Evil™ Revelations for\n<br>Nintendo 3DS brings a straight shot\n<br>of spine-chilling terror to the\n<br>handheld console scene, one that\n<br>fans of the iconic survival horror\n<br>series won’t want to miss!<br>\n<br>\n<br>Set in the time period between\n<br>Resident Evil 4™ and\n<br>Resident Evil 5™, this title features\n<br>a brand new storyline for\n<br>series favourites Jill Valentine and\n<br>Chris Redfield, introduces new\n<br>characters Parker Luciani and Jessica\n<br>Sherawat, and offers entirely original\n<br>environments for players to\n<br>cautiously explore.",
+  "release_date_on_eshop": "2013-03-28",
+  "product_code": "CTR-P-ABRP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Shooter"
+  ],
+  "features": [
+    "Supports Internet Play",
+    "Displays 3D Visuals",
+    "Supports Local Play",
+    "Supports StreetPass",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "16"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Online Interactions Not Rated by the ESRB<br><br>\nPlease use Parental Controls to restrict 3D access for children 6 and under.\n\nDue to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "CAPCOM",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

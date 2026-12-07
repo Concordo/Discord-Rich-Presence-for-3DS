@@ -1,0 +1,38 @@
+{
+  "tid": "00040000000CBC00",
+  "uid": "50010000013091",
+  "name": "PICROSS e2",
+  "formal_name": "PICROSS e2",
+  "description": "This is the sequel to \"Picross e\" with\na navigation feature to make gameplay\neven smoother. Like the previous\ngame, this game has 150 new\npuzzles, plus an all new gameplay\nelement known as \"Micross.\"\n<br/><br/>\n\"Picross\" is a \"Picture Crossword\nPuzzle Game\" in which you use\nnumbers as hints to complete\nillustrations. The rules are simple and\neasy to understand. Anyone can do it!",
+  "release_date_on_eshop": "2013-01-24",
+  "product_code": "CTR-N-JP2P",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Puzzle"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.\n<br><br>\nSupports Circle Pad Pro",
+  "descriptors": [],
+  "publisher": "Jupiter",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

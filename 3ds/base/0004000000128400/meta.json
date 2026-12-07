@@ -1,0 +1,38 @@
+{
+  "tid": "0004000000128400",
+  "uid": "50010000022024",
+  "name": "PICROSS e4",
+  "formal_name": "PICROSS e4",
+  "description": "The 4th game in the Picross e series,\nwith a Navigation Feature!<br/>\nAs fans requested, new 20x15\npuzzles have been added. Micross and\nMega Picross modes are also\nincluded, with 150+ new puzzles!\nTutorials and rule options let\nnewcomers to the series start playing\nwith ease. With save data from\nprevious games, you can also play\nadditional Special Puzzles. Picross is\na \"Picture Crossword Puzzle Game\"\nwhere numbers act as hints to\ncomplete images. The rules are simple\nand easy to grasp. Anyone can do it!",
+  "release_date_on_eshop": "2014-05-22",
+  "product_code": "CTR-N-JEPP",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Puzzle"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Jupiter",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

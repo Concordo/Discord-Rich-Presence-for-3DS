@@ -1,0 +1,28 @@
+{
+  "tid": "000480044B50364B",
+  "uid": "50010000003295",
+  "name": "Saekong-Alkong",
+  "formal_name": "Saekong-Alkong",
+  "description": null,
+  "release_date_on_eshop": "2009-04-02",
+  "product_code": "TWL-N-KP6K",
+  "platform_name": "Nintendo DSiWare",
+  "region": "KR",
+  "genres": [
+    "액션"
+  ],
+  "features": [],
+  "languages": [
+    "en",
+    "fr",
+    "es"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo"
+}

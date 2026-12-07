@@ -1,0 +1,37 @@
+{
+  "tid": "00040000000A8700",
+  "uid": "50010000011894",
+  "name": "Professor Layton\nund die Maske der Wunder",
+  "formal_name": "Professor Layton\nund die Maske der Wunder",
+  "description": "Natürlich erzählt auch die fünfte\nEpisode der Kultserie wieder eine\npackende Story. Sie setzt einige Zeit\nnach den Ereignissen von Professor\nLayton und der Ruf des Phantoms ein.\nZusammen mit dem Professor, Luke\nund Emmy versuchen die Spieler, dem\nmysteriösen Maskierten Gentleman\nEinhalt zu gebieten. Er terrorisiert die\nStadt Monte d’Or mit dunkler Magie\nund verwandelt ihre Bewohner\nbeispielsweise zu Stein. Der Professor\nvermutet, dass die geheimnisvolle\nMaske des Chaos dahinter steckt. Von\nihr heißt es, dass sie jedem, der sie\naufsetzt, ungeheure Macht verleiht.\nSeine Nachforschungen führen den\nProfessor zurück in ein dunkles\nKapitel seiner Vergangenheit. Dort\nverbirgt sich womöglich der Schlüssel\nzur Lösung seiner Probleme in der\nGegenwart. In Rückblenden lernen die\nSpieler die Eltern des Professors und\nseinen Jugendfreund Randall kennen.\nSie können in die Rolle des\n17-jährigen Layton schlüpfen, der\ngerade seine Leidenschaft für die\nArchäologie entdeckt - und für diese\nEntdeckung einen hohen Preis\nbezahlen muss ...",
+  "release_date_on_eshop": "2012-10-26",
+  "product_code": "CTR-N-AKKD",
+  "platform_name": "Nintendo 3DS (Karte/Download)",
+  "region": "DE",
+  "genres": [
+    "Puzzle",
+    "Abenteuer"
+  ],
+  "features": [
+    "3D-Darstellung wird verwendet",
+    "SpotPass wird unterstützt",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "de"
+  ],
+  "rating_system": {
+    "name": "USK",
+    "age": "0"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Verwenden Sie die Kindersicherung, um den 3D-Modus für Kinder unter 6 Jahren einzuschränken.<br><br>Aufgrund der Größe des Spiels kann das Herunterladen der digitalen Version dieses Titels länger dauern als bei anderen Nintendo eShop-Spielen. Beim Kauf können Sie zwischen „Jetzt herunterladen“ wählen, wodurch der Download des Spiels sofort beginnt, oder „Später herunterladen“, wodurch das Spiel heruntergeladen wird, wenn Ihr System in den „Ruhemodus“ wechselt.<br><br>Zum Herunterladen dieser Software benötigen Sie möglicherweise eine zusätzliche kompatible SD-Karte oder SDHC-Karte mit freiem Speicherplatz. Weitere Informationen zu Speicheroptionen finden Sie unter support.nintendo.com. Separat erhältlich.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

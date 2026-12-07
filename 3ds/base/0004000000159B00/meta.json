@@ -1,0 +1,41 @@
+{
+  "tid": "0004000000159B00",
+  "uid": "50010000034275",
+  "name": "LEGO® Jurassic World™ ",
+  "formal_name": "LEGO® Jurassic World™ ",
+  "description": "LEGO Jurassic World™ Jurassic World est le premier jeu vidéo qui permet aux joueurs de découvrir les quatre films Jurassic Park sous une forme LEGO amusante.<br><br>Revivez les moments clés des quatre films Jurassic : Une aventure de 65 millions d'années, désormais sous la forme de briques LEGO classiques amusantes !<br><br>Faites des ravages en incarnant un dinosaure LEGO : choisissez parmi 20 dinosaures, dont le sympathique Triceratops, le mortel Raptor, le féroce Compsognath, Compy et même le puissant T-Rex.<br><br>Personnalisez votre propre collection de dinosaures : collectionnez l'ambre LEGO et expérimentez l'ADN pour créer des dinosaures complètement originaux, comme le Dilophosaurus Rex.<br><br>Créez une population de dinosaures, puis explorez Isla Nubla et Isla Sorna : placez vos créations de dinosaures uniques dans les prairies tout en accomplissant des missions spéciales de jeu gratuit.",
+  "release_date_on_eshop": "2015-06-12",
+  "product_code": "CTR-N-BLJE",
+  "platform_name": "Nintendo 3DS Retail/Download",
+  "region": "FR",
+  "genres": [
+    "Action",
+    "Aventure"
+  ],
+  "features": [
+    "Affichage 3D"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "pt"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Le téléchargement de la version numérique de ce jeu peut prendre plus de temps que celui des autres jeux sur le Nintendo eShop. Au moment de l'achat, vous pouvez choisir entre « Télécharger maintenant » pour télécharger le jeu immédiatement ou « Télécharger plus tard » pour télécharger le jeu lorsque la console passe en mode repos.<br><br>Vous devrez peut-être remplacer votre carte SD actuelle par une carte SDHC ou une carte microSDHC avec suffisamment d'espace disponible pour télécharger ce logiciel.\nVisitez support.nintendo.com pour plus d’informations sur les options de stockage.",
+  "descriptors": [
+    "Cartoon Violence",
+    "Crude Humor"
+  ],
+  "publisher": "WB Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

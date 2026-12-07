@@ -1,0 +1,32 @@
+{
+  "tid": "000480044B34484A",
+  "uid": "50010000000782",
+  "name": "ヒーローオブスパルタ",
+  "formal_name": "ヒーローオブスパルタ",
+  "description": null,
+  "release_date_on_eshop": "2010-05-31",
+  "product_code": "TWL-N-K4HJ",
+  "platform_name": "Nintendo DSiWare",
+  "region": "JP",
+  "genres": [
+    "アクション",
+    "アドベンチャー"
+  ],
+  "features": [],
+  "languages": [
+    "en",
+    "fr",
+    "es"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "13"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Blood",
+    "Violence"
+  ],
+  "publisher": "Gameloft"
+}

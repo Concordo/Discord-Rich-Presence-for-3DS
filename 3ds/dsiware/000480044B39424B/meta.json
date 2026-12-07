@@ -1,0 +1,28 @@
+{
+  "tid": "000480044B39424B",
+  "uid": "50010000001007",
+  "name": "Jazzy Billieodeu",
+  "formal_name": "Jazzy Billieodeu",
+  "description": null,
+  "release_date_on_eshop": "2010-01-11",
+  "product_code": "TWL-N-K9BK",
+  "platform_name": "Nintendo DSiWare",
+  "region": "KR",
+  "genres": [
+    "스포츠",
+    "시뮬레이션",
+    "Multiplayer"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Aksys Games"
+}

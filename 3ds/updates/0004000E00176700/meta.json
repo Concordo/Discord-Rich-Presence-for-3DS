@@ -1,0 +1,35 @@
+{
+  "tid": "0004000E00176700",
+  "uid": "50010000039505",
+  "name": "PROJECT CROSS ZONE 2(1.2)",
+  "formal_name": "PROJECT CROSS ZONE 2(1.2)",
+  "description": null,
+  "release_date_on_eshop": "2016-02-16",
+  "product_code": "CTR-U-BX2K",
+  "platform_name": "Software Update",
+  "region": "KR",
+  "genres": [
+    "업데이트 데이터"
+  ],
+  "features": [
+    "3D 영상 대응"
+  ],
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "rating_system": {
+    "name": "GRB",
+    "age": "15"
+  },
+  "version": "v2.2.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "BANDAI NAMCO Entertainment",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

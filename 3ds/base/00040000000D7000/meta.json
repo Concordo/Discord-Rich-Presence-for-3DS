@@ -1,0 +1,39 @@
+{
+  "tid": "00040000000D7000",
+  "uid": "50010000017433",
+  "name": "Batman:\nArkham Origins Blackgate",
+  "formal_name": "Batman:\nArkham Origins Blackgate",
+  "description": "Batman: Arkham Origins Blackgate is\na 2.5-D game developed by Armature\nStudios that brings the Batman\nArkham experience for the first time to\nNintendo 3DS™. A companion game\nto Batman: Arkham Origins, players\ncan continue the storyline of the\nconsole version and discover more\ndetails of the Dark Knight’s past.",
+  "release_date_on_eshop": "2013-11-07",
+  "product_code": "CTR-P-AZEP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "16"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Due to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n<br><br>\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "WB Games",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

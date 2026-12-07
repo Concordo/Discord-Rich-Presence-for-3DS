@@ -1,0 +1,36 @@
+{
+  "tid": "00040000000D5700",
+  "uid": "50010000017813",
+  "name": "Nintendo 3DS™ Guide: Louvre\n(German Version)",
+  "formal_name": "Nintendo 3DS™ Guide: Louvre\n(German Version)",
+  "description": "Nintendo 3DS Guide: Louvre ist eine\nSoftware für Besucher des Louvre in\nParis. Mit dieser Download-Software\nkommst du zu Hause auf deinem\nNintendo 3DS in den Genuss des\nAudioguides, der auch im Museum\nverwendet wird.\n<br/><br/>\nDie Software kann auf verschiedene\nWeise eingesetzt werden. Zum Beispiel\nkannst du damit vor einem Besuch\neine Route durch das Museum planen\noder sie einfach als Einstieg in die\nfaszinierende Welt der Kunst nutzen.\n<br/><br/>\nDank der wunderbaren Fotos und\nAudiokommentare kannst du die\nKunstwerke im Louvre auf eigene\nFaust erkunden. Mithilfe des\nMuseumsplans findest du dich leicht\nzurecht und kannst sogar eine virtuelle\nFührung durch die weitläufigen\nAbteilungen des Louvre unternehmen.\nWeitere Merkmale der Software sind\n3D-Modelle und hochauflösende\nBilder bestimmter Kunstwerke. Sie\nermöglichen dir ein fantastisches\nErlebnis, das es nur auf Nintendo 3DS\ngibt!",
+  "release_date_on_eshop": "2013-11-27",
+  "product_code": "CTR-P-AL8D",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "DE",
+  "genres": [
+    "Lifestyle"
+  ],
+  "features": [
+    "3D-Darstellung wird verwendet",
+    "SpotPass wird unterstützt",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "de"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.2.0",
+  "disclaimer": "Aufgrund der großen Datenmenge kann der Download der Software lange dauern. Bitte laden Sie es herunter, während Ihr Nintendo 3DS aufgeladen wird.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

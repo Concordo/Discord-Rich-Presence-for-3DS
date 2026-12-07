@@ -1,0 +1,33 @@
+{
+  "tid": "000400000011D500",
+  "uid": "50010000018293",
+  "name": "PIKMIN Short Movies 3D",
+  "formal_name": "PIKMIN Short Movies 3D",
+  "description": "Distribution of this software ended at 10:00 on Thursday, October 8, 2020.<br>*Software can be exchanged using the download number within the validity period.<br>*After distribution ends, the videos recorded in this software will be available for free on YouTube, etc.<br>\n<br>----------------------------------------------<br>Pikmin are mysterious animal-like and plant-like creatures with leaves and flowers on their heads. They live together with Captain Olimar, an astronaut who came to their planet, collecting various treasures on the planet. Pikmin are usually active in games, but this time they have stepped out of the game world and become CG animations. Three short stories can be enjoyed in 3D (of course, 2D viewing is also possible): ``Midnight Juice'' where Captain Olimar makes his favorite juice, ``Treasure in a Bottle'' where Pikmin encounters a mysterious treasure, and ``An Extraordinary Day'', a grand spectacle that unfolds at a construction site.",
+  "release_date_on_eshop": "2014-11-06",
+  "product_code": "CTR-N-BPSJ",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "US",
+  "genres": [
+    "Other"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "E"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Distribution of this software ended at 10:00 on Thursday, October 8, 2020.<br>*After distribution ends, the videos recorded in this software will be available for free on YouTube, etc.<br>\n<br>This software is software that allows you to watch videos.<br>This is not software that allows you to enjoy games.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "tid": "000400000F70B000",
+  "uid": "50010000042506",
+  "name": "FIFTEEN",
+  "formal_name": "FIFTEEN",
+  "description": "In FIFTEEN you must rearrange the blocks to display in order of 1 to 15. Using the touch screen you can manipulate the position of each block to accomplish the objective. Beginning order of the blocks is random and adds to the endless challenge!",
+  "release_date_on_eshop": "2017-03-30",
+  "product_code": "KTR-N-CFNP",
+  "platform_name": "New 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Arcade",
+    "Puzzle",
+    "Strategy"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "RCMADIAX",
+  "smdh": {
+    "flags": [
+      "New3DS",
+      "SaveData"
+    ]
+  }
+}

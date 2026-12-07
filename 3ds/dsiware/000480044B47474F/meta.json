@@ -1,0 +1,26 @@
+{
+  "tid": "000480044B47474F",
+  "uid": "50010000003601",
+  "name": "Game & Watch™\nFlagman",
+  "formal_name": "Game & Watch™\nFlagman",
+  "description": "Nintendo first began releasing the Game & Watch series in 1980. This collection of games was available on portable LCD devices, and each title featured a game and a clock. Each Game & Watch title features two modes of play: GAME A (memorize the order of raised flags) and GAME B (raise flags as quick as you can). While some controls have been changed in the DSiWare version to better suit the Nintendo DSi system, the appearance of the game itself has not been altered.\n\nMemorize the order in which flags are raised, then raise them in the same order (GAME A) or raise the correct flag according to the corresponding number (GAME B). Earn one point each time you raise the correct flag, but lose one of your remaining tries if you raise a flag out of order or if you let the time bar run out. The game ends when you have no tries left.",
+  "release_date_on_eshop": "2010-04-19",
+  "product_code": "TWL-N-KGGO",
+  "platform_name": "Nintendo DSiWare",
+  "region": "US",
+  "genres": [
+    "Action"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo"
+}

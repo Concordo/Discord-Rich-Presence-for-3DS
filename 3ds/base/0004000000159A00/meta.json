@@ -1,0 +1,41 @@
+{
+  "tid": "0004000000159A00",
+  "uid": "50010000034275",
+  "name": "LEGO® Jurassic World™ ",
+  "formal_name": "LEGO® Jurassic World™ ",
+  "description": "Im Anschluss an die epischen Handlungsstränge von\nJurassic Park, Die verlorene Welt:\nJurassic Park und Jurassic Park III, as\nsowie das mit Spannung erwartete Jurassic\nWelt, LEGO® Jurassic World™ ist die\nerstes Videospiel, in dem Spieler sein werden\nin der Lage, alle vier noch einmal zu erleben und zu erleben\nJurassic-Filme. Neu erfunden in LEGO\nFormular und in der Unterschrift von TT Games vermerkt\nklassischer LEGO-Humor, der mitreißend ist\nAbenteuer schafft Unvergessliches\nSzenen und Actionsequenzen aus dem\nFilme, die den Fans das Durchspielen ermöglichen\nSchlüsselmomente und geben ihnen das\nGelegenheit, das vollständig zu erkunden\nweitläufiges Gelände der Isla Nublar und\nIsla Sorna.",
+  "release_date_on_eshop": "2015-06-12",
+  "product_code": "CTR-N-BLJE",
+  "platform_name": "Nintendo 3DS Retail/Download",
+  "region": "DE",
+  "genres": [
+    "Aktion",
+    "Abenteuer"
+  ],
+  "features": [
+    "3D-Darstellung wird verwendet"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "pt"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "* Spiel enthält\nEnglischer Voice-Over.",
+  "descriptors": [
+    "Cartoon Violence",
+    "Crude Humor"
+  ],
+  "publisher": "WB Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

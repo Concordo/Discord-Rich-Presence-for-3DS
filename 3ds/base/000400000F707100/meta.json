@@ -1,0 +1,33 @@
+{
+  "tid": "000400000F707100",
+  "uid": "50010000041276",
+  "name": "BlockForm",
+  "formal_name": "BlockForm",
+  "description": "A unique puzzle/platform game where colour affect the character's behaviour.\n<br>How quickly can you finish this game?",
+  "release_date_on_eshop": "2016-08-25",
+  "product_code": "KTR-N-CBFP",
+  "platform_name": "New 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Puzzle",
+    "Platformer"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "CW-Games",
+  "smdh": {
+    "flags": [
+      "New3DS",
+      "SaveData"
+    ]
+  }
+}

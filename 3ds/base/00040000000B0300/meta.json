@@ -1,0 +1,40 @@
+{
+  "tid": "00040000000B0300",
+  "uid": "50010000012772",
+  "name": "Fractured Soul",
+  "formal_name": "Fractured Soul",
+  "description": "Old-school platforming on two\nscreens!\n<br/><br/>\nFractured Soul is a classic\nside-scrolling platform game with a\ntwist: it is played across both screens\nat once! Created by platform gamers\nfor platform gamers, and exclusively\nfor Nintendo 3DS, Fractured Soul\nliterally adds a new dimension to this\nmuch-loved genre.",
+  "release_date_on_eshop": "2013-01-10",
+  "product_code": "CTR-N-JFDP",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "features": [
+    "Nintendo Network"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "12"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Fantasy Violence"
+  ],
+  "publisher": "Endgame Studios",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

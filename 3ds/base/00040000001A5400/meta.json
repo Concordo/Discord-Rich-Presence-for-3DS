@@ -1,0 +1,32 @@
+{
+  "tid": "00040000001A5400",
+  "uid": "50010000040016",
+  "name": "Ninja Smasher!",
+  "formal_name": "Ninja Smasher!",
+  "description": "An exhilarating 2D ninja action game where you control a ninja and fight against an army of monsters!\nNinja runs! Ninja flies! Ninja kills!\nThe nimble actions performed by the ninja are extremely exhilarating!\n\nUse various ninja techniques such as swords, shuriken, and ninjutsu to rescue the kidnapped princess!",
+  "release_date_on_eshop": "2017-05-01",
+  "product_code": "CTR-N-KNJJ",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "features": [],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "This software does not support 3D display.",
+  "descriptors": [],
+  "publisher": "PUMO",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

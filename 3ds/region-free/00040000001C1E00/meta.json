@@ -1,0 +1,40 @@
+{
+  "tid": "00040000001C1E00",
+  "uid": "50010000045116",
+  "name": "Detective Pikachu™",
+  "formal_name": "Detective Pikachu™",
+  "description": "Detective Pikachu is on the case!\n<br>\n<br>Put your detective hat on – it’s time to crack the case of a boy’s missing father in Detective Pikachu, a unique adventure game filled with beloved Pokémon.\n<br>\n<br>Follow the story of Tim Goodman, an 18-year-old university student with a strong sense of justice, and form an unlikely partnership with a peculiar talking Pikachu! Gather evidence, interview witnesses, and piece together a variety of clues to unravel the many mysteries surrounding Ryme City.\n<br>\n<br>This game also supports Japanese<br>\n<br>Visit amiibo.nintendo.eu for compatible amiibo™ and the latest information. To use amiibo on Nintendo 3DS, Nintendo 3DS XL and Nintendo 2DS systems a Nintendo 3DS NFC Reader/Writer is required.",
+  "release_date_on_eshop": "2018-03-23",
+  "product_code": "CTR-N-A98A",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "FREE",
+  "genres": [
+    "Adventure"
+  ],
+  "features": [
+    "amiibo"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Game in 2D.<br><br>Due to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or<br>“Download Later” to download the game when the system enters “Sleep Mode.”<br><br>You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.<br><br>amiibo™ compatible game (software update may be required). Wii U and New Nintendo 3DS™ XL systems have built-in amiibo support; other systems in the Nintendo 3DS family require a peripheral device (available 2015; sold separately). Compatibility and functionality of amiibo figures may vary per game. Visit http://www.nintendo.com/amiibo/compatibility/ for specific details on how each amiibo works. amiibo sold separately.",
+  "descriptors": [
+    "Comic Mischief",
+    "Mild Cartoon Violence"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "tid": "0004000000183000",
+  "uid": "50010000038476",
+  "name": "JOHNNY'S PAYDAY PANIC",
+  "formal_name": "JOHNNY'S PAYDAY PANIC",
+  "description": null,
+  "release_date_on_eshop": "2015-11-25",
+  "product_code": "CTR-N-KAKY",
+  "platform_name": "닌텐도 3DS 다운로드",
+  "region": "US",
+  "genres": [
+    "Action"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "GRB",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "OFFICE CREATE",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

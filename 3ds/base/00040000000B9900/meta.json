@@ -1,0 +1,38 @@
+{
+  "tid": "00040000000B9900",
+  "uid": "50010000013755",
+  "name": "Real Heroes: Firefighter 3D",
+  "formal_name": "Real Heroes: Firefighter 3D",
+  "description": "Stelle dich der Hitze an vorderster Front und schlüpfe auf dem Nintendo 3DS in die Rolle eines unerfahrenen Feuerwehrmanns, der zum Helden werden soll. Bedienen Sie das Handwerkszeug. Zielen Sie mit Wasserstrahlen, schwingen Sie Äxte und öffnen Sie Türen. Zu dem ohnehin schon intensiven Drama kommt noch eine beeindruckende Besetzung an Synchronsprechern hinzu. Werden Sie zum seltensten aller Güter – ein echter Held!<br>\n<br>In diesem First-Person-Feuer- und Rettungs-Actionspiel schlüpfen die Spieler in die rußverschmierten Stiefel eines Alltagshelden und schlüpfen als frischgebackener Akademiekadett in die Rolle eines frischgebackenen Akademiekadetten, der in einer Großstadtfeuerwache seinen Anfang nimmt. Die Spieler müssen die Werkzeuge ihres Handwerks wie Axt, Schlauch und Säge nutzen, um wütende Flammen zu bekämpfen, explosive Umgebungen zu meistern und Überlebende zu retten.",
+  "release_date_on_eshop": "2013-04-04",
+  "product_code": "CTR-N-ARHZ",
+  "platform_name": "Nintendo 3DS Download Only",
+  "region": "DE",
+  "genres": [
+    "Aktion",
+    "Abenteuer",
+    "Simulation"
+  ],
+  "features": [
+    "3D-Darstellung wird verwendet"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Zum Herunterladen dieser Software benötigen Sie möglicherweise eine zusätzliche kompatible SD-Karte oder SDHC-Karte mit freiem Speicherplatz. Besuchen Sie support.nintendo.com für Informationen zu Speicheroptionen. Separat erhältlich.",
+  "descriptors": [
+    "Violent References"
+  ],
+  "publisher": "rondomedia",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tid": "000400000F705600",
+  "uid": "50010000041700",
+  "name": "Breath of Fire II™",
+  "formal_name": "Breath of Fire II™",
+  "description": "You are the last member of the Dragon clan, fighting to rid the world of a growing evil. A cast of unusual and exciting companions joins you in your adventures across a wondrous land full of magic and mystery. You'll find strange mystic items, memorable monsters and exotic locations in your quest to conquer evil. There's strategy and spellcasting galore in the hours of compelling action and adventure that awaits you!",
+  "release_date_on_eshop": "2016-11-24",
+  "product_code": "KTR-N-UBBE",
+  "platform_name": "Super Nintendo",
+  "region": "US",
+  "genres": [
+    "RPG"
+  ],
+  "features": [
+    "Enhanced for New 3DS"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Mild Violence"
+  ],
+  "publisher": "CAPCOM",
+  "smdh": {
+    "flags": [
+      "New3DS",
+      "SaveData"
+    ]
+  }
+}

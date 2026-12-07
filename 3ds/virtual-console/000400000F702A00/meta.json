@@ -1,0 +1,38 @@
+{
+  "tid": "000400000F702A00",
+  "uid": "50010000040737",
+  "name": "Super Ghouls'n Ghosts™",
+  "formal_name": "Super Ghouls'n Ghosts™",
+  "description": "The third game in the legendary Ghosts 'n Goblins series of video games, Super Ghouls 'n Ghosts follows Arthur in another quest to rescue the princess, his fair maiden and damsel in distress at large. Players take control of Arthur and defeat the creatures of the night to save the day once more. Discover what glory awaits those brave enough to take on the armies of Super Ghouls 'n Ghosts.",
+  "release_date_on_eshop": "2016-06-23",
+  "product_code": "KTR-N-UAPE",
+  "platform_name": "Super Nintendo",
+  "region": "US",
+  "genres": [
+    "Action",
+    "Arcade",
+    "Platformer"
+  ],
+  "features": [
+    "Enhanced for New 3DS"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Mild Violence"
+  ],
+  "publisher": "CAPCOM",
+  "smdh": {
+    "flags": [
+      "New3DS",
+      "SaveData"
+    ]
+  }
+}

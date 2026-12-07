@@ -1,0 +1,45 @@
+{
+  "tid": "0004000000112C00",
+  "uid": "",
+  "name": "Conception II - Children of the Seven Stars",
+  "formal_name": "Conception II - Children of the Seven Stars",
+  "description": null,
+  "release_date_on_eshop": "2013-08-22",
+  "product_code": "CTR-P-BCCE",
+  "platform_name": "Nintendo 3DS Retail/Download",
+  "region": "US",
+  "genres": [
+    "RPG"
+  ],
+  "features": [
+    "Supports Internet Play",
+    "Displays 3D Visuals",
+    "Supports Local Play",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "17"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Index Digital Media, Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

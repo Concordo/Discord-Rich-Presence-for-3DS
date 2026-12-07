@@ -1,0 +1,34 @@
+{
+  "tid": "000400000007DC00",
+  "uid": "50010000009747",
+  "name": "Kirby's Dream Land™ 2",
+  "formal_name": "Kirby's Dream Land™ 2",
+  "description": "In his second Game Boy™\nadventure, Kirby must solve the\nmystery behind the disappearance of\nrainbow bridges that link the islands\nof Dream Land. Travel through all\nseven isles while battling the minions\nof King Dedede, and team up with\nKirby's friends Rick the Hamster, Kine\nthe Fish and Coo the Owl.\n<br/><br/>\nKirby's animal pals have their own\nunique abilities and can also magnify\nKirby's powers, too! And you'll need\nall the help you can get, to face a\nnew enemy: the malevolent Dark\nMatter!",
+  "release_date_on_eshop": "2012-05-17",
+  "product_code": "CTR-N-RBNP",
+  "platform_name": "Game Boy",
+  "region": "EU",
+  "genres": [
+    "Platformer"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

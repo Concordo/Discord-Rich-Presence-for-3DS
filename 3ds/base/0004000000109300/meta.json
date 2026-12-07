@@ -1,0 +1,39 @@
+{
+  "tid": "0004000000109300",
+  "uid": "50010000020913",
+  "name": "Shanghai Mahjong",
+  "formal_name": "Shanghai Mahjong",
+  "description": "Bamboos, Circles, Winds, Dragons:\nassemble splendid 3D tiles by\ntraditional colour and clear the\nplaying area to win!\n<br/><br/>\n- 5 game modes\n<br/><br/>\n- The authentic Shanghai Mahjong\ngame on your Nintendo 3DS™\n<br/><br/>\n- A Time Attack mode so you can\nbreak all the records!",
+  "release_date_on_eshop": "2015-03-12",
+  "product_code": "CTR-P-BSMP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Board Game"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "nl"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.\nVisit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Bigben Interactive",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

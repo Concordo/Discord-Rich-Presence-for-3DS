@@ -1,0 +1,39 @@
+{
+  "tid": "0004000000139700",
+  "uid": "",
+  "name": "Big Hero 6 - Battle in the Bay",
+  "formal_name": "Big Hero 6 - Battle in the Bay",
+  "description": null,
+  "release_date_on_eshop": "2015-12-10",
+  "product_code": "CTR-P-BH6P",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Action"
+  ],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "GSP",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

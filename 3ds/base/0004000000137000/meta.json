@@ -1,0 +1,31 @@
+{
+  "tid": "0004000000137000",
+  "uid": "",
+  "name": "Tomodachi Life Welcome Version",
+  "formal_name": "Tomodachi Life Welcome Version",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-N-NC6K",
+  "platform_name": "닌텐도 3DS 다운로드",
+  "region": "KR",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "rating_system": {
+    "name": "GRB",
+    "age": "All"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "tid": "0004000E00167800",
+  "uid": "50010000040097",
+  "name": "YO-KAI WATCH©:\nUpdate",
+  "formal_name": "YO-KAI WATCH©:\n<br>Update",
+  "description": "An update for YO-KAI WATCH is now\n<br>available from Nintendo eShop. All\n<br>customers who own a copy of YO-KAI\n<br>WATCH should download the update.\n<br>This will update the software to\n<br>Version 1.1 with the following\n<br>amendments:\n<br><br/><br/>\n<br>- Various bugs have been fixed in\n<br>order to provide a smoother gaming\n<br>experience.\n<br><br/><br/>\n<br>• Once the update has been\n<br>downloaded, it will be installed\n<br>automatically.\n<br><br/><br/>\n<br>We apologize for any inconvenience\n<br>caused, and recommend downloading\n<br>this update to ensure a smooth game\n<br>experience.",
+  "release_date_on_eshop": "2016-04-28",
+  "product_code": "CTR-U-AYWP",
+  "platform_name": "Update Data",
+  "region": "EU",
+  "genres": [
+    "Update Data"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports Local Play",
+    "Supports StreetPass",
+    "Supports SpotPass",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v1.1.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.\nVisit support.nintendo.com for information about storage options. Sold separately.\n",
+  "descriptors": [
+    "Comic Mischief",
+    "Mild Fantasy Violence"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

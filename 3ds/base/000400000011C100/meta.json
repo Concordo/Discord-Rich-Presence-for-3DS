@@ -1,0 +1,44 @@
+{
+  "tid": "000400000011C100",
+  "uid": "50010000015213",
+  "name": "Chat-A-Lot",
+  "formal_name": "Chat-A-Lot",
+  "description": null,
+  "release_date_on_eshop": "2013-07-24",
+  "product_code": "CTR-N-JCTP",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "EU",
+  "genres": [
+    "Communication",
+    "Lifestyle"
+  ],
+  "features": [
+    "Supports Internet Play",
+    "Displays 3D Visuals",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Teyon",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

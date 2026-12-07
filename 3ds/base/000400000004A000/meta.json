@@ -1,0 +1,35 @@
+{
+  "tid": "000400000004A000",
+  "uid": "50010000008033",
+  "name": "The Adventures of Tintin - The Game",
+  "formal_name": "The Adventures of Tintin - The Game",
+  "description": "``The Adventures of Tintin ★The Secret of the Unicorn★'' is a much-talked-about movie based on the popular Belgian comic ``The Adventures of Tintin'', which was conceived by director Steven Spielberg for 30 years. This is the director's first 3D movie turned into a complete action game! You can easily enjoy the power of 3D movies on your Nintendo 3DS.",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-P-ATNE",
+  "platform_name": "ニンテンドー3DSカードソフト",
+  "region": "US",
+  "genres": [
+    "Adventure"
+  ],
+  "features": [],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "pt"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Ubisoft Entertainment",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

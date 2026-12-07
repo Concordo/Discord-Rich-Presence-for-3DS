@@ -1,0 +1,35 @@
+{
+  "tid": "0004000000171B00",
+  "uid": "50010000038525",
+  "name": "Pokémon™ Edición Amarilla",
+  "formal_name": "Pokémon™ Edición Amarilla",
+  "description": "You've got to be the very best, like\nno one ever was - and the only way\nto do that is by catching all the\nPokémon you can!\n<br/><br/>\nYour quest to catch 'em all and\ncomplete your Pokédex will take you\nall over the world, and maybe one\nday you'll even be able to defeat all\nthe Gym Leaders and collect their\nbadges!",
+  "release_date_on_eshop": "2016-02-27",
+  "product_code": "CTR-P-QBJA",
+  "platform_name": "Game Boy Color",
+  "region": "FREE",
+  "genres": [
+    "RPG",
+    "Adventure"
+  ],
+  "features": [
+    "Supports Local Play"
+  ],
+  "languages": [
+    "es"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "12"
+  },
+  "version": "v1.1.0",
+  "disclaimer": "This software supports Spanish only. Please search for another version of the title if you would like to play in a different language.\n<br><br>\nCommunication and expansion features from the original game are not available in this version. Wireless battling and trading is supported with Pokémon Red, Pokémon Blue, or Pokémon Yellow Version.\n<br><br>\nThis version of the game can only connect with Pokémon Red, Pokémon Blue, or Pokémon Yellow Version. It cannot connect with other Nintendo 3DS or Nintendo DS software.\n<br><br>\nYou may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.\nVisit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

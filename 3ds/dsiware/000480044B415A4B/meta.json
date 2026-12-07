@@ -1,0 +1,30 @@
+{
+  "tid": "000480044B415A4B",
+  "uid": "50010000001121",
+  "name": "ARC Seutail - Sakeo",
+  "formal_name": "ARC Seutail - Sakeo",
+  "description": null,
+  "release_date_on_eshop": "2010-09-20",
+  "product_code": "TWL-N-KAZK",
+  "platform_name": "Nintendo DSiWare",
+  "region": "KR",
+  "genres": [
+    "스포츠",
+    "Multiplayer"
+  ],
+  "features": [
+    "Supports DS Wireless Play",
+    "Supports DS Download Play"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Aksys Games"
+}

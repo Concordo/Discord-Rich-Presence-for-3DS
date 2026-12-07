@@ -1,0 +1,32 @@
+{
+  "tid": "0004000000094100",
+  "uid": "50010000012266",
+  "name": "MIGHTY BOMB JACK™",
+  "formal_name": "MIGHTY BOMB JACK™",
+  "description": "When the royal family is imprisoned\ninside the Great Pyramid of Evil by the\ndemon Belzebut, it's up to Jack, the\nonly remaining heir, to rescue them.<br>\n<br>\nAs Mighty Bomb Jack you must jump\nand glide through treacherous\ncorridors and enemy-infested rooms,\ncollecting bombs and treasures as you\ngo.<br>\n<br>\nJack can increase his abilities by\ncollecting Mighty Coins - but don't be\ngreedy or you'll be sent to the\nTorture Room!",
+  "release_date_on_eshop": "2012-10-25",
+  "product_code": "CTR-N-TAUP",
+  "platform_name": "NES",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "TECMO KOEI GAMES CO., LTD.",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

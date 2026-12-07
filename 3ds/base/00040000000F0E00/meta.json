@@ -1,0 +1,43 @@
+{
+  "tid": "00040000000F0E00",
+  "uid": "50010000037935",
+  "name": "Disney Frozen - Olaf's Quest",
+  "formal_name": "Disney Frozen - Olaf's Quest",
+  "description": "This is a side-scrolling action game featuring the always cheerful and mischievous Olaf from the Disney movie ``Frozen.''<br>Olaf goes on an adventure to collect as many beautiful flowers as he can to give a bouquet to his beloved Anna.<br>If you find a lot of flowers and items on the stage, you will be able to enjoy Olaf's fashion.<br>Characters from the movie such as Sven and Marshmallow also appear!<br>Help Olaf fly, roll, and do his best.",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-P-AEHE",
+  "platform_name": "ニンテンドー3DSカードソフト",
+  "region": "US",
+  "genres": [
+    "Action",
+    "Puzzle"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "M"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "GameMill Entertainment",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

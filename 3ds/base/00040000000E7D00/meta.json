@@ -1,0 +1,40 @@
+{
+  "tid": "00040000000E7D00",
+  "uid": "50010000014554",
+  "name": "Animal Hospital",
+  "formal_name": "Animal Hospital",
+  "description": "The sick animals need you!\n<br/><br/>\n- Live the dream life of a true\nveterinarian.\n<br/><br/>\n- Improve and expand your surgery\nto accommodate more patients.\n<br/><br/>\n- Dogs, cats, horses, birds… they all\nneed your care!",
+  "release_date_on_eshop": "2013-10-24",
+  "product_code": "CTR-P-AZFP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Lifestyle"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports StreetPass"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "nl"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.\nVisit support.nintendo.com for information about storage options. Sold separately.\n",
+  "descriptors": [],
+  "publisher": "Bigben Interactive",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tid": "0004000E001A1C00",
+  "uid": "50010000046055",
+  "name": "SmileBASIC 3.6 Update",
+  "formal_name": "SmileBASIC 3.6 Update",
+  "description": "SmileBASIC 3.6 Update",
+  "release_date_on_eshop": "2018-06-28",
+  "product_code": "CTR-U-JPKP",
+  "platform_name": "Update Data",
+  "region": "EU",
+  "genres": [
+    "Update Data"
+  ],
+  "features": [
+    "Supports Online Play",
+    "Displays 3D Visuals",
+    "Supports Local Play",
+    "Supports SpotPass",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "zh",
+    "ko",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v1.1.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "SmileBoom",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

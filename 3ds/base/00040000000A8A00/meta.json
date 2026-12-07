@@ -1,0 +1,37 @@
+{
+  "tid": "00040000000A8A00",
+  "uid": "50010000011891",
+  "name": "Il professor Layton\ne la maschera dei miracoli",
+  "formal_name": "Il professor Layton\ne la maschera dei miracoli",
+  "description": "Il quinto gioco della serie offre 150\nrompicapi nuovi di zecca e una nuova\nserie di minigiochi direttamente dalla\nvaligia del professore. Il professor\nLayton e la maschera dei miracoli\nvanta anche 365 Enigmi del giorno,\ndistribuiti quotidianamente tramite\nNintendo Network - un enigma al\ngiorno per un anno intero dal giorno\ndel lancio del gioco.",
+  "release_date_on_eshop": "2012-10-26",
+  "product_code": "CTR-N-AKKI",
+  "platform_name": "Nintendo 3DS (scheda/scaric.)",
+  "region": "IT",
+  "genres": [
+    "Puzzle",
+    "Avventura"
+  ],
+  "features": [
+    "Visualizzazione effetti visivi 3D",
+    "Supporta SpotPass",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Utilizza il controllo genitori per limitare la modalità 3D ai bambini di età pari o inferiore a 6 anni.<br><br>A causa delle grandi dimensioni del gioco, il download della versione digitale di questo titolo potrebbe richiedere più tempo rispetto ad altri giochi del Nintendo eShop. Al momento dell'acquisto, puoi scegliere tra \"Scarica ora\", che avvia immediatamente il download del gioco, o \"Scarica più tardi\", che scarica il gioco quando il tuo sistema entra in \"modalità sospensione\".<br><br>Potrebbe essere necessaria una scheda SD o una scheda SDHC compatibile aggiuntiva con spazio libero per scaricare questo software. Per ulteriori informazioni sulle opzioni di archiviazione, visitare support.nintendo.com. Venduto separatamente.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

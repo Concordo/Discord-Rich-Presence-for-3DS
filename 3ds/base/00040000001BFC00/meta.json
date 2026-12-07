@@ -1,0 +1,37 @@
+{
+  "tid": "00040000001BFC00",
+  "uid": "50010000043115",
+  "name": "METROID Samus Returns\n(일본어)",
+  "formal_name": "METROID Samus Returns\n(일본어)",
+  "description": "惑星SR-388に生息する浮遊生命体「メトロイド」を駆逐するため、さまざまな武器やアイテムを駆使し、迷路のようなステージを探索する2Dアクションゲーム。\n<br>ゲームボーイで発売された『メトロイドⅡ』に、新たなアクションや能力、要素を加えたフルリメイク作品です。",
+  "release_date_on_eshop": "2017-09-15",
+  "product_code": "CTR-N-A9AJ",
+  "platform_name": "3DS 카드/다운로드 소프트웨어",
+  "region": "JP",
+  "genres": [
+    "アクション",
+    "シューティング"
+  ],
+  "features": [
+    "3D映像対応",
+    "amiibo",
+    "New 3DS対応"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "このゲームのサイズが大きいため、このタイトルのデジタル バージョンのダウンロードには、他の Nintendo eShop ゲームと比べて時間がかかる場合があります。購入時に、「今すぐダウンロード」を選択してゲームのダウンロードをすぐに開始するか、または<br>「後でダウンロード」を選択すると、システムが「スリープ モード」に入ったときにゲームをダウンロードします。<br><br>このソフトウェアをダウンロードするには、現在の SD カードを、十分な空き容量のある互換性のある SDHC カードまたは microSDHC カードにアップグレードする必要がある場合があります。<br>ストレージ オプションの詳細については、support.nintendo.com にアクセスしてください。別売りです。",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

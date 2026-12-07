@@ -1,0 +1,31 @@
+{
+  "tid": "000400000019F400",
+  "uid": "50010000040017",
+  "name": "ポラーラ -Polara-",
+  "formal_name": "ポラーラ -Polara-",
+  "description": "``Polara'' features the main character, Lala, who keeps running forward while changing the color of her protective suit.<br>Run through a city surrounded by defense systems,<br>\"Color change speed run action\".<br>\n<br>Attacks from defense systems can be prevented by matching the color of defense clothing.<br>You can pass safely.<br>On the other hand, if the colors are different, it will be destroyed.<br>\n<br>The only operations you need to do are \"jump\" and \"change\". But it's hot.<br>\n<br>Simple, but not easy.<br>This is a new type of speed run action.",
+  "release_date_on_eshop": "2016-04-13",
+  "product_code": "CTR-N-KPLJ",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "US",
+  "genres": [
+    "Action"
+  ],
+  "features": [],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "This software does not support 3D display.",
+  "descriptors": [],
+  "publisher": "CIRCLE Ent.",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

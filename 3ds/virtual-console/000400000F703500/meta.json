@@ -1,0 +1,37 @@
+{
+  "tid": "000400000F703500",
+  "uid": "50010000041557",
+  "name": "Super Castlevania IV",
+  "formal_name": "Super Castlevania IV",
+  "description": "In the peaceful country of Transylvania, there is a legend of an evil castle and its master, the Prince of Darkness, Dracula. Once every hundred years, the powers of good mysteriously weaken, and evil attempts to resurrect Dracula. It's up to the Belmont clan to take up the eternal fight against the vampire. Players take on the role of Simon Belmont, armed with the legendary whip, Vampire Killer, to defeat Dracula and his evil minions. Luckily, Simon has many additional weapons at his disposal, including axes, holy water, crosses, knives and even a magical stopwatch that can stop the flow of time for a spell. Simon must travel through 11 stages, beginning in the countryside, to reach Dracula's Castle, all the while overcoming perilous traps and hideous monsters. Only the power of the Belmonts can quell the looming darkness.",
+  "release_date_on_eshop": "2016-09-08",
+  "product_code": "KTR-N-UAUE",
+  "platform_name": "Super Nintendo",
+  "region": "US",
+  "genres": [
+    "Action",
+    "Platformer"
+  ],
+  "features": [
+    "Enhanced for New 3DS"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Fantasy Violence"
+  ],
+  "publisher": "KONAMI",
+  "smdh": {
+    "flags": [
+      "New3DS",
+      "SaveData"
+    ]
+  }
+}

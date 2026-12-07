@@ -1,0 +1,37 @@
+{
+  "tid": "00040000001D7800",
+  "uid": "",
+  "name": "Breakout Defense 2",
+  "formal_name": "Breakout Defense 2",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-N-BE2P",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "nuGAME",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

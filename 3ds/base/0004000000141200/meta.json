@@ -1,0 +1,37 @@
+{
+  "tid": "0004000000141200",
+  "uid": "",
+  "name": "Nintendo Anime Channel",
+  "formal_name": "Nintendo Anime Channel",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-N-KLTP",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.1.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

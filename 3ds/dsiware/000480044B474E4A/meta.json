@@ -1,0 +1,34 @@
+{
+  "tid": "000480044B474E4A",
+  "uid": "50010000002461",
+  "name": "ギャングスター2：Kings of L.A.",
+  "formal_name": "ギャングスター2：Kings of L.A.",
+  "description": null,
+  "release_date_on_eshop": "2010-04-12",
+  "product_code": "TWL-N-KGNJ",
+  "platform_name": "Nintendo DSiWare",
+  "region": "JP",
+  "genres": [
+    "アクション",
+    "シューティング",
+    "レース"
+  ],
+  "features": [],
+  "languages": [
+    "en",
+    "fr",
+    "es"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "13"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Suggestive Themes",
+    "Tobacco Reference",
+    "Violence"
+  ],
+  "publisher": "Gameloft"
+}

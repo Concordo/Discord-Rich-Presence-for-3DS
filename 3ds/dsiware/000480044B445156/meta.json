@@ -1,0 +1,35 @@
+{
+  "tid": "000480044B445156",
+  "uid": "50010000003164",
+  "name": "DRAGON QUEST® WARS™",
+  "formal_name": "DRAGON QUEST® WARS™",
+  "description": "Take control of a squad of monsters\nfrom the Dragon Quest series and\nwage war!While the rules are simple,\nstrategy is the key to victory.\nFeatures single-player and DS\nWireless Play.",
+  "release_date_on_eshop": "2009-10-09",
+  "product_code": "TWL-N-KDQV",
+  "platform_name": "Nintendo DSiWare",
+  "region": "EU",
+  "genres": [
+    "Puzzle",
+    "Strategy"
+  ],
+  "features": [
+    "Supports DS Wireless Play"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "As of May 20, 2014, the Nintendo Wi-Fi Connection service for Nintendo DSi and Wii systems has been retired. Online features of this game are no longer available after this date but this game still provides an entertaining experience in offline mode. \n<br><br>\nTo learn more about this service change, please visit support.nintendo.com/servicesupdate.\n\n",
+  "descriptors": [
+    "Mild Cartoon Violence",
+    "Mild Language"
+  ],
+  "publisher": "Square Enix, Inc."
+}

@@ -1,0 +1,28 @@
+{
+  "tid": "000480044B4F534B",
+  "uid": "50010000005523",
+  "name": "Gareuchyeojwodalling",
+  "formal_name": "Gareuchyeojwodalling",
+  "description": null,
+  "release_date_on_eshop": "2010-04-28",
+  "product_code": "TWL-N-KOSK",
+  "platform_name": "ニンテンドーDSiウェア",
+  "region": "KR",
+  "genres": [
+    "어드벤처",
+    "시뮬레이션",
+    "기타"
+  ],
+  "features": [],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "12"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "スターフィッシュ･エスディ"
+}

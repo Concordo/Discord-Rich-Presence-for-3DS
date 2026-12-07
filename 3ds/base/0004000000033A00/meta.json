@@ -1,0 +1,38 @@
+{
+  "tid": "0004000000033A00",
+  "uid": "50010000000212",
+  "name": "Tom Clancy’s™\nSplinter Cell® 3D",
+  "formal_name": "Tom Clancy’s™\nSplinter Cell® 3D",
+  "description": "Coming exclusively to\nNintendo 3DS™, Tom Clancy’s\nSplinter Cell 3D is the highly\nanticipated handheld game in the\nmultimillion-selling Splinter Cell series\nthat redefined the stealth/action\ngenre.\n<br/><br/>\nIn Tom Clancy’s Splinter Cell 3D,\nSam Fisher is sent behind enemy lines\nin the Korean Peninsula to prevent\nWWIII by investigating the responsible\nparty that sunk the USS Clarence E.\nWalsh, the U.S.’s most advanced\ncruiser. Through his investigation, Sam\nlearns that the key parties who are\nplanning to use the Masse Kernels and\nlaunch WWIII are war comrade\nDouglas Shetland, Displace\nInternational, and Admiral Otomo, the\nThird Echelon Information Self\nDefence Force (I-SDF) contact. His\ngoal will be to infiltrate their lines and\nexpose their deeds before they\nmanage to launch a new and deadly\nworldwide conflict.",
+  "release_date_on_eshop": "2013-03-28",
+  "product_code": "CTR-P-ASCP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Shooter"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "16"
+  },
+  "version": "v0.1.1",
+  "disclaimer": "Please use Parental Controls to restrict 3D access for children 6 and under.\n<br><br>\nDue to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n<br><br>\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.\n\n",
+  "descriptors": [],
+  "publisher": "Ubisoft",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

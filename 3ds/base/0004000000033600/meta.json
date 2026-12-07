@@ -1,0 +1,43 @@
+{
+  "tid": "0004000000033600",
+  "uid": "50010000000562",
+  "name": "The Legend of Zelda™:\nOcarina of Time 3D",
+  "formal_name": "The Legend of Zelda™:\n<br>Ocarina of Time 3D",
+  "description": "Legend of Zelda: Ocarina of Time 3D\n<br>is an unforgettable classic from the\n<br>Nintendo 64 console, reborn on\n<br>Nintendo 3DS. Enjoy Zelda 3D and\n<br>enter the land of Hyrule in this action\n<br>adventure andembark on a quest \n<br>through time to combat evil!",
+  "release_date_on_eshop": "2012-10-04",
+  "product_code": "CTR-N-AQEP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "12"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Please use Parental Controls to restrict 3D access for children 6 and under.\n\nDue to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Animated Blood",
+    "Suggestive Themes",
+    "Fantasy Violence"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

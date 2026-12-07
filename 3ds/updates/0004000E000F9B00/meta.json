@@ -1,0 +1,32 @@
+{
+  "tid": "0004000E000F9B00",
+  "uid": "50010000028295",
+  "name": "更新データ Ver. 1.4\nダービースタリオンGOLD",
+  "formal_name": "更新データ Ver. 1.4\nダービースタリオンGOLD",
+  "description": "2015年3月25日更新\n\nニンテンドー3DSソフト『ダービースタリオンGOLD』の更新データです。\nより快適なプレイ環境を提供するための更新となっています。\n『ダービースタリオンGOLD』をお持ちのお客様は、必ずダウンロードしてください。",
+  "release_date_on_eshop": "2015-03-25",
+  "product_code": "CTR-U-BDSJ",
+  "platform_name": "更新データ",
+  "region": "JP",
+  "genres": [
+    "更新データ"
+  ],
+  "features": [],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "A"
+  },
+  "version": "v4.8.0",
+  "disclaimer": "ニンテンドー3DSソフト『ダービースタリオンGOLD』の更新データです。本データはダウンロード後、ニンテンドー3DSのHOMEメニューにアイコンが表示されません。「本体設定」の「追加コンテンツ」に、本データが表示されますが、削除しないようにご注意ください。",
+  "descriptors": [],
+  "publisher": "KADOKAWA GAMES",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

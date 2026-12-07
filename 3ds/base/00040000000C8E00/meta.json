@@ -1,0 +1,31 @@
+{
+  "tid": "00040000000C8E00",
+  "uid": "",
+  "name": "Club Nintendo Picross",
+  "formal_name": "Club Nintendo Picross",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-N-JPQK",
+  "platform_name": "닌텐도 3DS 다운로드",
+  "region": "KR",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "rating_system": {
+    "name": "GRB",
+    "age": "All"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

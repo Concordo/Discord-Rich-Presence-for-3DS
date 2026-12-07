@@ -1,0 +1,32 @@
+{
+  "tid": "0004000E000D5900",
+  "uid": "50010000024880",
+  "name": "Nintendo 3DS™ Guide: Louvre\n(Spanish Version) Update",
+  "formal_name": "Nintendo 3DS™ Guide: Louvre\n(Spanish Version) Update",
+  "description": "Hay una actualización disponible para\n\"Nintendo 3DS Guide: Louvre\" en\nNintendo eShop.\n<br/><br/>\nRecomendamos que todos los\nclientes que hayan adquirido una\ncopia de \"Nintendo 3DS Guide:\nLouvre\" se descarguen esta\nactualización.\n<br/><br/>\nPara actualizar el software, inicia el\njuego mientras la consola\nNintendo 3DS o 2DS está conectada\na internet. Después selecciona\n\"Configuración\" y, a continuación,\n\"Actualizar la guía\" en la pantalla del\ntítulo.\n<br/><br/>\nAl actualizar el programa, este\npasará a la versión 1.1 en la que se\nsolucionan los siguientes errores:\n<br/><br/>\n• Cambia la localización de las\nexposiciones tras la finalización de los\ntrabajos de restauración de la Victoria\nalada de Samotracia.\n<br/><br/>\n• Activa el itinerario Obras maestras\nen el modo Interior.\n<br/><br/>\n• El servicio de chat morse dentro de\nBatalla en internet se suspende\n<br/><br/>\n• Añade nuevas exposiciones tras la\napertura del ala Sully.\n<br/><br/>\n• Otros ajustes para mejorar la\nexperiencia de juego.\n<br/><br/>\nPedimos disculpas por las molestias\ny te recomendamos que te descargues\nesta actualización para sacar el\nmáximo partido al juego.",
+  "release_date_on_eshop": "2014-08-08",
+  "product_code": "CTR-U-AL8S",
+  "platform_name": "Update Data",
+  "region": "ES",
+  "genres": [
+    "Datos de actualización"
+  ],
+  "features": [],
+  "languages": [
+    "es"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v1.3.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

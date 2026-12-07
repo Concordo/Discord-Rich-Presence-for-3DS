@@ -1,0 +1,37 @@
+{
+  "tid": "00040000000D1E00",
+  "uid": "50010000014572",
+  "name": "マリオ AND ドンキーコング\nミニミニカーニバル",
+  "formal_name": "マリオ AND ドンキーコング\nミニミニカーニバル",
+  "description": "下画面のタイルをうまく並べ替えて、「おもちゃのミニマリオ」を制限時間以内にゴールへと導くアクションパズルゲームです。ミニマリオは、パネルに描かれた道に沿って進み、その様子は上画面で立体的にリアルタイムに映し出されます。ミニゲームも収録されているほか、オリジナルのステージを作って世界中のユーザーと交換することもできます。",
+  "release_date_on_eshop": "2013-07-24",
+  "product_code": "CTR-N-JB7J",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "JP",
+  "genres": [
+    "アクション",
+    "パズル"
+  ],
+  "features": [
+    "インターネット対応",
+    "3D映像対応",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "このソフトウェアをダウンロードするには、追加の互換性のある SD カードまたは空き容量のある SDHC カードが必要になる場合があります。ストレージ オプションの詳細については、support.nintendo.com にアクセスしてください。別売りです。",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

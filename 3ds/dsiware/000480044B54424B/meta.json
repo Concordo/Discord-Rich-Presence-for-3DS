@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B54424B",
+  "uid": "50010000005578",
+  "name": "Simsimtalchul Geimjeonjip - Jaemipangpang Pyeon",
+  "formal_name": "Simsimtalchul Geimjeonjip - Jaemipangpang Pyeon",
+  "description": null,
+  "release_date_on_eshop": "2009-02-25",
+  "product_code": "TWL-N-KTBK",
+  "platform_name": "ニンテンドーDSiウェア",
+  "region": "KR",
+  "genres": [
+    "보드"
+  ],
+  "features": [
+    "DSワイヤレスプレイ対応",
+    "DSダウンロードプレイ対応"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo"
+}

@@ -1,0 +1,37 @@
+{
+  "tid": "00040000001D5100",
+  "uid": "",
+  "name": "Double Breakout",
+  "formal_name": "Double Breakout",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-N-BRFP",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "nuGAME",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

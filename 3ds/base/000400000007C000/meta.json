@@ -1,0 +1,44 @@
+{
+  "tid": "000400000007C000",
+  "uid": "",
+  "name": "Sherlock Holmes - The Mystery of the Frozen City",
+  "formal_name": "Sherlock Holmes - The Mystery of the Frozen City",
+  "description": null,
+  "release_date_on_eshop": "2014-11-06",
+  "product_code": "CTR-P-AHAP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Adventure",
+    "Puzzle"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports StreetPass"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "The contents of the software are the same as the packaged version released on August 29, 2013.<br>Due to the large amount of data, it may take a long time to download the software. Please download while charging your Nintendo 3DS.",
+  "descriptors": [],
+  "publisher": "Focus Home Interactive",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

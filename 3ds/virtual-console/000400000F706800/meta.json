@@ -1,0 +1,36 @@
+{
+  "tid": "000400000F706800",
+  "uid": "50010000042046",
+  "name": "Demon's Crest™",
+  "formal_name": "Demon's Crest™",
+  "description": "Firebrand must set off to recover the six magical stones of the Demon Crest before the realms of humans and demons fall into the hands of his evil nemesis, Phalanx. Breathe fire, claw walls and hover across seven intense levels as you fight to save the realms from eternal unrest!",
+  "release_date_on_eshop": "2016-12-08",
+  "product_code": "KTR-N-UBHE",
+  "platform_name": "Super Nintendo",
+  "region": "US",
+  "genres": [
+    "Action",
+    "Platformer",
+    "Arcade"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Animated Violence"
+  ],
+  "publisher": "CAPCOM",
+  "smdh": {
+    "flags": [
+      "New3DS",
+      "SaveData"
+    ]
+  }
+}

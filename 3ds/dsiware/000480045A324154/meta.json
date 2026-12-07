@@ -1,0 +1,29 @@
+{
+  "tid": "000480045A324154",
+  "uid": "",
+  "name": "WarioWare: Touched! DL Nintendo",
+  "formal_name": "WarioWare: Touched! DL Nintendo",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "TWL-N-Z2AT",
+  "platform_name": "Nintendo DSiWare",
+  "region": "EU",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es"
+  ],
+  "rating_system": {
+    "name": "",
+    "age": ""
+  },
+  "version": "v0.2.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo"
+}

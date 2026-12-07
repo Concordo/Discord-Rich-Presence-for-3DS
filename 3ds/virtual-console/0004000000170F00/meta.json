@@ -1,0 +1,30 @@
+{
+  "tid": "0004000000170F00",
+  "uid": "50010000038655",
+  "name": "ポケットモンスター ピカチュウ (日文版)",
+  "formal_name": "ポケットモンスター ピカチュウ (日文版)",
+  "description": null,
+  "release_date_on_eshop": "2016-02-26",
+  "product_code": "CTR-N-RCPA",
+  "platform_name": "GAME BOY",
+  "region": "FREE",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CGSRR",
+    "age": "6"
+  },
+  "version": "v1.1.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "tid": "0004000E000CF400",
+  "uid": "50010000016120",
+  "name": "更新データ Ver. 1.2\n妖怪ウォッチ",
+  "formal_name": "更新データ Ver. 1.2\n妖怪ウォッチ",
+  "description": "ニンテンドー3DSソフト『妖怪ウォッチ』の更新データです。『妖怪ウォッチ』をお持ちのお客様は、必ずダウンロードしてください。各種不具合が改善されます。",
+  "release_date_on_eshop": "2014-07-25",
+  "product_code": "CTR-U-AYWJ",
+  "platform_name": "更新データ",
+  "region": "JP",
+  "genres": [
+    "更新データ"
+  ],
+  "features": [
+    "3D映像対応",
+    "ローカルプレイ対応",
+    "すれちがい通信対応",
+    "いつの間に通信対応",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "A"
+  },
+  "version": "v2.5.0",
+  "disclaimer": "ニンテンドー3DSソフト『妖怪ウォッチ』の更新データです。\n<br>本データはダウンロード後、ニンテンドー3DSのHOMEメニューにアイコンが表示されません。\n<br>「本体設定」の「追加コンテンツ」に、本データが表示されますが、削除しないようにご注意ください。",
+  "descriptors": [],
+  "publisher": "LEVEL-5 Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

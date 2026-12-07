@@ -1,0 +1,33 @@
+{
+  "tid": "00040000001BEB00",
+  "uid": "50010000043062",
+  "name": "MHXX データ移行アプリ",
+  "formal_name": "モンスターハンターダブルクロス データ移行アプリ",
+  "description": "ニンテンドー3DS版とNitendo Switch版の間で、セーブデータを移行するためのプログラムです。\n<br>このプログラムを使用するには、ニンテンドー3DSソフト『モンスターハンタークロス』または『モンスターハンターダブルクロス 』のセーブデータと、Nintendo Switchソフト『モンスターハンターダブルクロス Nintendo Switch Ver.』が必要です。",
+  "release_date_on_eshop": "2017-08-23",
+  "product_code": "CTR-N-J2MJ",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "JP",
+  "genres": [
+    "その他"
+  ],
+  "features": [
+    "3D映像対応"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "A"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "このソフトウェアをダウンロードするには、現在の SD カードを、十分な空き容量のある互換性のある SDHC カードまたは microSDHC カードにアップグレードする必要がある場合があります。<br>ストレージ オプションの詳細については、support.nintendo.com にアクセスしてください。別売りです。",
+  "descriptors": [],
+  "publisher": "CAPCOM",
+  "smdh": {
+    "flags": [
+      "Allow3D"
+    ]
+  }
+}

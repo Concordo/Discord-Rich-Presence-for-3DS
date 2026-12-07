@@ -1,0 +1,42 @@
+{
+  "tid": "00040000001D1C00",
+  "uid": "50010000045936",
+  "name": "WarioWare™ Gold",
+  "formal_name": "WarioWare™ Gold",
+  "description": "The latest in the WarioWare series is coming to Nintendo 3DS family systems! Which means, there’s a new way to play Wario’s strangely satisfying microgames.\n<br>\n<br>With classics and new additions, there are 300 microgames to enjoy, making this the biggest entry in the series! Press buttons, tilt the system, use the Touch Screen and microphone, and dig that crazy action while it’s hot!",
+  "release_date_on_eshop": "2018-07-27",
+  "product_code": "CTR-N-AWXA",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "FREE",
+  "genres": [
+    "Action",
+    "Party"
+  ],
+  "features": [
+    "Supports Local Play",
+    "amiibo"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v2.3.0",
+  "disclaimer": "Due to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or<br>“Download Later” to download the game when the system enters “Sleep Mode.”<br><br>You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Cartoon Violence",
+    "Crude Humor"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "tid": "00040000000C9900",
+  "uid": "50010000010076",
+  "name": "ジョニーカンフー",
+  "formal_name": "ジョニーカンフー",
+  "description": "2012 年 11 月 30 日更新。更新内容は次のとおりです。<br>白黒ステージに新たなバリエーションを追加しました。<br>ゲームプレイバランスを調整しました。<br><br>Johnny Kung Fu™ は、古いものと新しいものを組み合わせたオールドスクール アクション ゲームです。 Johnny Kung Fu™ では、一見平凡な男性ジョニーのカンフー衣装を着ることになります。ワン氏として知られる謎の男が率いる地元の組織犯罪グループ、ワン氏はジョニーに腹を立てているようで、ガールフレンドのポーラを捕らえた。待ち伏せが彼を待っていることを知っていたジョニーは、それにもかかわらず、誘拐犯をワン氏の隠れ家の塔の1つに追い込みます。ジョニーはポーラを救うことができるのか？それとも王剛氏が勝つのか？",
+  "release_date_on_eshop": "2012-07-12",
+  "product_code": "CTR-N-JKFJ",
+  "platform_name": "Nintendo 3DS Download Only",
+  "region": "JP",
+  "genres": [
+    "アクション",
+    "アーケード",
+    "アドベンチャー",
+    "格闘"
+  ],
+  "features": [
+    "3D映像対応"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "A"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "このソフトウェアをダウンロードするには、追加の互換性のある SD カードまたは空き容量のある SDHC カードが必要になる場合があります。ストレージ オプションの詳細については、support.nintendo.com にアクセスしてください。別売りです。",
+  "descriptors": [],
+  "publisher": "CyberFront Corporation",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

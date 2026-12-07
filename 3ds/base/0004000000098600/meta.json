@@ -1,0 +1,43 @@
+{
+  "tid": "0004000000098600",
+  "uid": "50010000010355",
+  "name": "LEGO® Batman™ 2: DC Super Heroes",
+  "formal_name": "LEGO® Batman™ 2: DC Super Heroes",
+  "description": "Batman und Robin kehren in LEGO® Batman™ 2: DC Super Heroes zurück, der mit Spannung erwarteten Fortsetzung von LEGO® Batman™: The Videogame. Dieses Mal verbündet sich das dynamische Duo mit anderen berühmten DC-Superhelden, darunter Superman, Wonder Woman und Green Lantern, um die berüchtigten Schurken Lex Luthor und The Joker daran zu hindern, Gotham City zu zerstören.   Batman-Fans jeden Alters werden eine neue und originelle Geschichte voller klassischer LEGO-Videospiel-Action und Humor genießen, während die Spieler darum kämpfen, die Bösewichte wieder hinter Gitter zu bringen.",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-P-ALBE",
+  "platform_name": "Nintendo 3DS Retail Only",
+  "region": "DE",
+  "genres": [
+    "Aktion",
+    "Abenteuer",
+    "Mehrspieler"
+  ],
+  "features": [
+    "3D-Darstellung wird verwendet",
+    "Lokales Spiel wird unterstützt",
+    "StreetPass wird unterstützt"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "pt"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v1.0.0",
+  "disclaimer": "Vertreibung: LEGO Batman 2: DC Super Heroes\nFirmenname: Inplay Interactive Co., Ltd.\nNutzungsebene: Alle Benutzer\nKlassifizierungsnummer: CC-NV-121123-004\nKlassifizierungsdatum: 23.11.2012.\nGeschäftsberichtsnummer für Produktion/Vertrieb: Nr. 2006-000020",
+  "descriptors": [
+    "Cartoon Violence"
+  ],
+  "publisher": "WB Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

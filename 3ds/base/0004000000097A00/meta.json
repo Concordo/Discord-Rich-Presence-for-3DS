@@ -1,0 +1,44 @@
+{
+  "tid": "0004000000097A00",
+  "uid": "50010000010372",
+  "name": "L'Era Glaciale 4 - Continenti alla Deriva - Giochi Polari",
+  "formal_name": "L'Era Glaciale 4 - Continenti alla Deriva - Giochi Polari",
+  "description": "Pronto a diventare bagnato, selvaggio e lanoso?<br><br>Unisciti ai tuoi personaggi preferiti dell'Era Glaciale in una competizione continentale di proporzioni glaciali!  Combatti per il tesoro con la Mandria e i Pirati nella loro avventura più folle di sempre!<br><br>Salta, distruggi e scatta in 10 selvaggi eventi artici!<br>Combatti per vincere ghiande d'oro, argento e bronzo.<br>Metti alla prova le tue abilità nella modalità Storia e Gioco libero.<br>Sfida i tuoi amici in una frenetica azione multigiocatore!",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-P-AQLI",
+  "platform_name": "Nintendo 3DS Retail Only",
+  "region": "IT",
+  "genres": [
+    "Avventura",
+    "Esport",
+    "Multigiocatore",
+    "Altro"
+  ],
+  "features": [
+    "Visualizzazione effetti visivi 3D"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Activision",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

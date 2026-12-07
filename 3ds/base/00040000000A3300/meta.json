@@ -1,0 +1,43 @@
+{
+  "tid": "00040000000A3300",
+  "uid": "50010000019093",
+  "name": "Mystery Murders: Jack the Ripper",
+  "formal_name": "Mystery Murders: Jack the Ripper",
+  "description": "Autumn, 1888.<br>There was a serial murder case in London where women were brutally murdered. The culprit was known as Jack the Ripper, and the incident remains in people's memories as a mysterious one.<br>\n<br>This game is a mystery adventure game based on Jack the Ripper. Players work together with the characters, a fortune teller, newspaper reporter, and police officer, to collect information and items about the incident. You can also get closer to the truth of the incident by solving mini-games scattered throughout the story.<br>One of the appeals of this game is the realistic graphics that remind you of the bizarre situations of the time. Let's solve the mystery and get closer to the real culprit.",
+  "release_date_on_eshop": "2013-12-25",
+  "product_code": "CTR-N-JAKE",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "US",
+  "genres": [
+    "Adventure",
+    "Puzzle"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "17"
+  },
+  "version": "v0.1.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Virtual Playground",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

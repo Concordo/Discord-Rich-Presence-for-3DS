@@ -1,0 +1,37 @@
+{
+  "tid": "0004000000075400",
+  "uid": "",
+  "name": "Mario Advance 3",
+  "formal_name": "Mario Advance 3",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-N-PADP",
+  "platform_name": "Game Boy Advance",
+  "region": "EU",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.1.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

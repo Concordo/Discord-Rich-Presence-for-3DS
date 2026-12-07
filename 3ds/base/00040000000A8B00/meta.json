@@ -1,0 +1,37 @@
+{
+  "tid": "00040000000A8B00",
+  "uid": "50010000011890",
+  "name": "Professor Layton\nen het Masker der Wonderen",
+  "formal_name": "Professor Layton\nen het Masker der Wonderen",
+  "description": "Naast 150 verse breinbrekers en een\nnieuwe serie minigames in de\nprofessors koffer, biedt Professor\nLayton en het Masker der Wonderen\ntoegang tot 365 extra dagelijkse\npuzzels die worden verdeeld via het\nNintendo Network. Dat is dus elke\ndag een nieuwe puzzel, tot een jaar\nna de lancering van het spel.",
+  "release_date_on_eshop": "2012-10-26",
+  "product_code": "CTR-N-AKKH",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "NL",
+  "genres": [
+    "Puzzelspel",
+    "Avonturenspel"
+  ],
+  "features": [
+    "Weergave van 3D-beelden",
+    "Ondersteunt SpotPass",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Gebruik ouderlijk toezicht om de 3D-modus te beperken voor kinderen van 6 jaar en jonger.<br><br>Vanwege de grote omvang van de game kan het downloaden van de digitale versie van deze titel langer duren dan bij andere Nintendo eShop-games. Op het moment van aankoop kun je kiezen tussen 'Nu downloaden', waarmee het downloaden van de game onmiddellijk begint, of 'Later downloaden', waarmee de game wordt gedownload wanneer je systeem in de 'slaapmodus' gaat.<br><br>Mogelijk hebt u een extra compatibele SD-kaart of SDHC-kaart met vrije ruimte nodig om deze software te downloaden. Ga voor meer informatie over opslagopties naar support.nintendo.com. Wordt apart verkocht.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

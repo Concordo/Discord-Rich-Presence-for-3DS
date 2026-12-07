@@ -1,0 +1,36 @@
+{
+  "tid": "0004000000067F00",
+  "uid": "50010000007226",
+  "name": "Spider-Man - Aux Frontieres du Temps",
+  "formal_name": "Spider-Man - Aux Frontieres du Temps",
+  "description": "Combattez aujourd'hui, sauvez demain. Incarnez Amazing Spider-Man™ et\nSpider-Man 2099 dans SPIDER-MAN™: EDGE OF TIME, une aventure pleine d'adrénaline qui met les joueurs en mission pour empêcher un événement cataclysmique qui mène à une issue inattendue : la mort d'Amazing Spider-Man.<br><br>Une histoire riche et bien conçue écrite par le célèbre écrivain Marvel™ Peter David<br>Mission épique pour sauver Spider-Man et le monde d'un avenir chaotique et dystopique dans une course contre la montre palpitante<br>Deux chronologies évoluent en parallèle avec des moments de cause à effet basés sur l'histoire<br>où les actions d'un Spider-Man ont un effet immédiat sur le monde de l'autre Spider-Man<br>Des capacités de combat uniques mettent en valeur l'agilité acrobatique d'Amazing et celle de 2099.\naméliorations technologiques<br>Les tout nouveaux mouvements de combat incluent<br>Hyper-Sense et leurre accéléré",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-P-AS7F",
+  "platform_name": "Nintendo 3DS Retail Only",
+  "region": "FR",
+  "genres": [
+    "Action",
+    "Aventure"
+  ],
+  "features": [
+    "Affichage 3D"
+  ],
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "12"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Veuillez utiliser le contrôle parental pour restreindre l'accès à la 3D aux enfants de 6 ans et moins.",
+  "descriptors": [],
+  "publisher": "Activision",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

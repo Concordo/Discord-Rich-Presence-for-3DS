@@ -1,0 +1,43 @@
+{
+  "tid": "0004000000066D00",
+  "uid": "50010000007687",
+  "name": "Super Pokémon™ Rumble",
+  "formal_name": "Super Pokémon™ Rumble",
+  "description": "Super Pokémon Rumble allows\n<br>players to battle against waves of\n<br>opposing wind-up Toy Pokémon, and\n<br>connect with a friend to battle\n<br>together. With over 600 Toy Pokémon\n<br>to collect, including those from the\n<br>Pokémon Black Version and Pokémon\n<br>White Version games, it's going to be\n<br>a Super Pokémon Rumble!",
+  "release_date_on_eshop": "2012-11-29",
+  "product_code": "CTR-N-ACCP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Action"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports Local Play",
+    "Supports StreetPass",
+    "Mii"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.2.0",
+  "disclaimer": "Please use Parental Controls to restrict 3D access for children 6 and under.\n<br><br>\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Mild Cartoon Violence"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

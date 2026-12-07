@@ -1,0 +1,40 @@
+{
+  "tid": "000400000017E900",
+  "uid": "50010000026037",
+  "name": "TouchBattleNinja",
+  "formal_name": "TouchBattleNinja",
+  "description": null,
+  "release_date_on_eshop": "2014-10-01",
+  "product_code": "CTR-N-JT5E",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "US",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "M"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "This software does not support 3D display.",
+  "descriptors": [],
+  "publisher": "SilverStarJapan",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

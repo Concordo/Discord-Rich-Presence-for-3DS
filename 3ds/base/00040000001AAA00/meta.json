@@ -1,0 +1,43 @@
+{
+  "tid": "00040000001AAA00",
+  "uid": "",
+  "name": "Dragon Ball Fusions",
+  "formal_name": "Dragon Ball Fusions",
+  "description": "Expand your Dragon Ball Fusions experience with additional content: \n<br>• New characters: Goku Black, SSGSS Vegito, Zamasu and more!\n<br>• New clothes\n<br>• New titles\n<br>• New special moves\n<br>\n<br>POWER UP FOR MAXIMUM FUSION!",
+  "release_date_on_eshop": "2016-08-04",
+  "product_code": "CTR-P-BDLP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "RPG",
+    "Action"
+  ],
+  "features": [
+    "Supports Local Play",
+    "Supports StreetPass"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "12"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "BNEI",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

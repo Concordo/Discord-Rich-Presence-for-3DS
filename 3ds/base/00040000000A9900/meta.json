@@ -1,0 +1,43 @@
+{
+  "tid": "00040000000A9900",
+  "uid": "50010000011978",
+  "name": "Crazy Chicken Pirates 3D",
+  "formal_name": "Crazy Chicken Pirates 3D",
+  "description": "The Chicken Island is home to\ncountless perils, hidden extras and\npirates who are by no means willing to\nsurrender themselves without a fight.\nPoint & shoot at birds as they scurry\nthrough the island and plunge bravely\ninto the waves. Complete your raid by\nslaying pirates and collecting hidden\ntreasures.",
+  "release_date_on_eshop": "2012-09-27",
+  "product_code": "CTR-N-JMNP",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Shooter",
+    "Action",
+    "Puzzle",
+    "Arcade"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Fantasy Violence"
+  ],
+  "publisher": "Teyon",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

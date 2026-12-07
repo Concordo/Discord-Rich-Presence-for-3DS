@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B464250",
+  "uid": "50010000005183",
+  "name": "Fishing Resort - GO Series",
+  "formal_name": "Fishing Resort - GO Series",
+  "description": null,
+  "release_date_on_eshop": "2010-06-16",
+  "product_code": "TWL-N-KFBP",
+  "platform_name": "ニンテンドーDSiウェア",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Sports"
+  ],
+  "features": [
+    "Supports DS Wireless Play"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.2.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "甲南電機製作所"
+}

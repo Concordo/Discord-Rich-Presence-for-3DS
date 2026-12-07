@@ -1,0 +1,43 @@
+{
+  "tid": "0004000000121100",
+  "uid": "50010000025536",
+  "name": "Turtle Tale",
+  "formal_name": "Turtle Tale",
+  "description": "Distribution of this software ended at 10:00 on Wednesday, October 10, 2018.<br>\n<br>----------------------------------------------<br>Take back Turtle Island after it was invaded by pirates! In this somewhat nostalgic side-scrolling action game, control Turtle Island's No. 1 hero ``Sheldon'' and fight off the terrifying ``Captain O'Hare Pirates.''<br>\n<br>Shoot the powerful water gun like a shotgun and defeat the many enemies that appear one after another.<br>\n<br>There are three stages in each of the five areas: beach, forest, cave, jungle, and sky, and the final stage after conquering the area is a battle with a boss. Plus, there are 15 additional bonus stages to unlock!<br>\n<br>Now, enjoy simple controls, colorful graphics, catchy music, and sound effects as you set off to reclaim Kameshima!",
+  "release_date_on_eshop": "2014-09-17",
+  "product_code": "CTR-N-JTLP",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v2.1.1",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Saturnine Games",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

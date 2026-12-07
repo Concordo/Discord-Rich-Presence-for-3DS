@@ -1,0 +1,43 @@
+{
+  "tid": "00040000000DD600",
+  "uid": "50010000017460",
+  "name": "Disney Infinity",
+  "formal_name": "Disney Infinity",
+  "description": "■What is Disney Infinity?<br>By reading character figures with a special reader (Disney Infinity Base),<br>This is a new game where you can freely play in the worldview of each work and the world of limitless imagination.<br>■3DS version...<br>In the 3DS version, you can enjoy a board game that follows the story.<br>Form a team with 3 characters! This is a game where 4 teams move around the board by rolling dice, aiming for victory while clearing various mini-games. There are over 50 mini-games with a wide variety of variations. Characters will level up each time you play, so create the strongest team!",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-P-ADYZ",
+  "platform_name": "ニンテンドー3DSカードソフト",
+  "region": "EU",
+  "genres": [
+    "Action"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports Local Play"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Local play for up to 2 players",
+  "descriptors": [],
+  "publisher": "Disney Interactive",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

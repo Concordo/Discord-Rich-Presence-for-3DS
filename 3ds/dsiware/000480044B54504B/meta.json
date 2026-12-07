@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B54504B",
+  "uid": "50010000005583",
+  "name": "Simsimtalchul Geimjeonjip - Matgogoseutop Pyeon",
+  "formal_name": "Simsimtalchul Geimjeonjip - Matgogoseutop Pyeon",
+  "description": null,
+  "release_date_on_eshop": "2008-12-24",
+  "product_code": "TWL-N-KTPK",
+  "platform_name": "ニンテンドーDSiウェア",
+  "region": "KR",
+  "genres": [
+    "보드"
+  ],
+  "features": [
+    "DSワイヤレスプレイ対応",
+    "DSダウンロードプレイ対応"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo"
+}

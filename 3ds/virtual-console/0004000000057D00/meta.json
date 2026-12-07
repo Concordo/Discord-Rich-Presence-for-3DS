@@ -1,0 +1,34 @@
+{
+  "tid": "0004000000057D00",
+  "uid": "50010000007964",
+  "name": "Wario Land:\nSuper Mario Land 3",
+  "formal_name": "Wario Land:\nSuper Mario Land 3",
+  "description": "Witness Wario’s world-famous debut\nas a playable character, in the first\ngame to bear the Wario Land name.<br>\n<br>\nIn Wario Land: Super Mario Land 3,\nthe greedy treasure seeker is on a\nquest to Kitchen Island where he\nplans to steal the pirates’ booty, to\nhelp him build a castle bigger than\nMario’s.<br>\n<br>\nUnlike Mario, Wario has some tough\nmoves at his disposal, like the body\nslam, and he can don different magic\nhats to turn him into Jet Wario, Bull\nWario and even Dragon Wario!",
+  "release_date_on_eshop": "2012-02-16",
+  "product_code": "CTR-N-RBAP",
+  "platform_name": "Game Boy",
+  "region": "EU",
+  "genres": [
+    "Platformer"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Mild Fantasy Violence"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

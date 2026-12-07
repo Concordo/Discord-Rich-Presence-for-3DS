@@ -1,0 +1,38 @@
+{
+  "tid": "000400000019A100",
+  "uid": "50010000040499",
+  "name": "Magic Hammer (日文版)",
+  "formal_name": "Magic Hammer (日文版)",
+  "description": "每个锤子都需要一个英雄！<br>\n<br>《魔锤》是一款开放世界动作角色扮演游戏，您可以使用魔锤踏上史诗般的冒险之旅！<br>\n<br>定制你的角色，探索城镇，在墓地战斗，并以第三人称漫游开放世界。<br>\n<br>升级以解锁新的魔法力量，前往不同的领域，驯服动物并对抗更强大的敌人！<br>\n<br>使用本地游戏或互联网与朋友一起玩整个故事模式合作社。<br>\n<br>《魔锤》还具有创意模式，可以单人游戏或合作游戏。",
+  "release_date_on_eshop": "2016-06-01",
+  "product_code": "CTR-N-KHMZ",
+  "platform_name": "Nintendo 3DS 下載",
+  "region": "TW",
+  "genres": [
+    "角色扮演"
+  ],
+  "features": [
+    "對應網路",
+    "對應3D影像",
+    "對應鄰近主機連線遊戲"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "zh"
+  ],
+  "rating_system": {
+    "name": "CGSRR",
+    "age": "12"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "注意事項：本軟體內容與［日本］版相同。遊戲內容及電子說明書均與該版本相同，以[日文] 顯示，並未經中文翻譯等處理。※若消費者因注意事項及說明書等未為中文翻譯而仍購買本軟體，則視為消費者同意不以本軟體未有中文翻譯而向本公司為任何請求或主張，敬請見諒。並請消費者自行承擔使用風險。\n® or TM is a registered trademark or trademark in Japan or other countries.\n\n※安全使用須知\n使用本軟體前，請選擇HOME選單的「安全使用須知」確認內容。\n須知中記載著顧及您健康與安全的重要說明。\n\n※關於此軟體的其他詳細資訊，請上任天堂網站查詢或電郵至以下地址。\n\n諮詢處：general@nintendo.com.hk",
+  "descriptors": [],
+  "publisher": "Cosen",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

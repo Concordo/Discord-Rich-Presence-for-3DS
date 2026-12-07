@@ -1,0 +1,42 @@
+{
+  "tid": "000400000017B700",
+  "uid": "",
+  "name": "Fire Emblem If - Byakuya Oukoku",
+  "formal_name": "Fire Emblem If - Byakuya Oukoku",
+  "description": null,
+  "release_date_on_eshop": "2016-02-19",
+  "product_code": "CTR-P-BFXZ",
+  "platform_name": "Nintendo 3DS Retail/Download",
+  "region": "TW",
+  "genres": [
+    "角色扮演",
+    "策略"
+  ],
+  "features": [
+    "對應網路",
+    "對應3D影像",
+    "對應鄰近主機連線遊戲",
+    "對應瞬間交錯通訊",
+    "對應悄悄通訊",
+    "Nintendo Network",
+    "amiibo"
+  ],
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "rating_system": {
+    "name": "CGSRR",
+    "age": "15"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

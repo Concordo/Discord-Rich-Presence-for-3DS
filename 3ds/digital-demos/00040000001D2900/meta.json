@@ -1,0 +1,38 @@
+{
+  "tid": "00040000001D2900",
+  "uid": "50010000045157",
+  "name": "Detective Pikachu™\nSpecial Demo",
+  "formal_name": "Detective Pikachu™\n<br>Special Demo",
+  "description": "Detective Pikachu is on the case!\n<br>\n<br>Put your detective hat on – it’s time to crack the case of a boy’s missing father in Detective Pikachu, a unique adventure game filled with beloved Pokémon.\n<br>\n<br>In this demo for Detective Pikachu, you can play the beginning of the release version of the game. If you choose to purchase the full game, your demo save data can be transferred so that you can continue playing from where you left off.\n<br>\n<br>This game also supports Japanese",
+  "release_date_on_eshop": "2018-04-05",
+  "product_code": "CTR-N-BZTA",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Adventure"
+  ],
+  "features": [],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Game in 2D.<br><br>You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.<br><br>amiibo™ compatible game (software update may be required). Wii U and New Nintendo 3DS™ XL systems have built-in amiibo support; other systems in the Nintendo 3DS family require a peripheral device (available 2015; sold separately). Compatibility and functionality of amiibo figures may vary per game. Visit http://www.nintendo.com/amiibo/compatibility/ for specific details on how each amiibo works. amiibo sold separately.",
+  "descriptors": [
+    "Comic Mischief",
+    "Mild Cartoon Violence"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

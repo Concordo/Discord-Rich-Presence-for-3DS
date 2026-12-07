@@ -1,0 +1,43 @@
+{
+  "tid": "000400000012AF00",
+  "uid": "",
+  "name": "Tenkai Knights - Brave Battle",
+  "formal_name": "Tenkai Knights - Brave Battle",
+  "description": null,
+  "release_date_on_eshop": "2014-09-25",
+  "product_code": "CTR-P-BTKP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Action"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports Local Play"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "BANDAI NAMCO Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

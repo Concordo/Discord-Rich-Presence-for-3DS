@@ -1,0 +1,46 @@
+{
+  "tid": "00040000000B6F00",
+  "uid": "50010000007666",
+  "name": "Girls' Fashion Shoot",
+  "formal_name": "Girls' Fashion Shoot",
+  "description": "„Magazinmodellsimulation“ betreut vom Modemagazin „nicola“.<br>Mein Ziel ist es, ein begehrter „Nicomo“ und Redakteur zu werden und ein Top-Modeführer zu werden, der mit meinen verschiedenen Koordinationen die Aufmerksamkeit aller auf sich zieht.<br>Sie können auch Profile mit Freunden austauschen und durch Kommunikation Koordinierungspunkte erhalten.",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-P-ANLD",
+  "platform_name": "ニンテンドー3DSカードソフト",
+  "region": "DE",
+  "genres": [
+    "Simulation"
+  ],
+  "features": [
+    "3D-Darstellung wird verwendet",
+    "Lokales Spiel wird unterstützt",
+    "StreetPass wird unterstützt",
+    "SpotPass wird unterstützt",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Ausschluss: National Model ★ Audition Super Star 2\nGegenseitig: Cyber Front Korea Co., Ltd.\nNutzungsgrad: Alle Benutzer\nKlassifizierungsnummer: CC-NV-120224-001\nDatum der Notenklassifizierung: 24.02.2012.\nNummer der Produktions-/Vertriebsgeschäftserklärung: 2003000002",
+  "descriptors": [],
+  "publisher": "Rising Star Games",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

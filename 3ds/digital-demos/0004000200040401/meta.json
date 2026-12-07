@@ -1,0 +1,37 @@
+{
+  "tid": "0004000200040401",
+  "uid": "",
+  "name": "CRUSH™3D (Demo Version)",
+  "formal_name": "CRUSH™3D (Demo Version)",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-T-ACRP",
+  "platform_name": "Nintendo 3DS Download Only",
+  "region": "EU",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "12"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "SEGA",
+  "smdh": {
+    "flags": [
+      "Allow3D"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "tid": "0004000000087C00",
+  "uid": "50010000010369",
+  "name": "Bella Sara\nL'aventure du cheval magique",
+  "formal_name": "Bella Sara\nL'aventure du cheval magique",
+  "description": "For the first time on\nNintendo 3DS™, discover the world\nfascinating by Bella Sara. Imagine and\ncreate your own magical horse,\ncome to the aid of your friends,\ncomplete many quests and\ncomplete all the challenges to earn\nnew accessories and make your\nfabulous mount a unique horse and\nlegendary.",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-P-AB2P",
+  "platform_name": "Nintendo 3DS (carte)",
+  "region": "EU",
+  "genres": [
+    "Adventure",
+    "RPG"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "nl",
+    "pt"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Bigben Interactive",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

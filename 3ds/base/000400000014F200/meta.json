@@ -1,0 +1,40 @@
+{
+  "tid": "000400000014F200",
+  "uid": "50010000036455",
+  "name": "Animal Crossing™: \nHappy Home Designer",
+  "formal_name": "Animal Crossing™: \nHappy Home Designer",
+  "description": "In this game, put your decorating\nskills to the test and design wonderful\nhomes to suit all your favourite Animal\nCrossing characters. Listen to each\nanimal's request, pick a style and\nfinish it off with furniture to turn their\ndream home into reality.\n<br/><br/>\n<br/><br/>\nThis game may contain product\nplacement and advertising.",
+  "release_date_on_eshop": "2015-10-02",
+  "product_code": "CTR-P-EDHP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Simulation"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports SpotPass",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Due to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n<br><br>\nYou may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.\nVisit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B4D384A",
+  "uid": "50010000002841",
+  "name": "ワンコといっしょ♪",
+  "formal_name": "ワンコといっしょ♪",
+  "description": null,
+  "release_date_on_eshop": "2010-01-18",
+  "product_code": "TWL-N-KM8J",
+  "platform_name": "Nintendo DSiWare",
+  "region": "JP",
+  "genres": [
+    "シミュレーション",
+    "ストラテジー"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Comic Mischief"
+  ],
+  "publisher": "Gameloft"
+}

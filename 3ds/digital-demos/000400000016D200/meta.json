@@ -1,0 +1,38 @@
+{
+  "tid": "000400000016D200",
+  "uid": "50010000033035",
+  "name": "Puzzle & Dragons Z + Super Mario Bros. Edition 特別試玩版",
+  "formal_name": "Puzzle & Dragons Z + Super Mario Bros. Edition 特別試玩版",
+  "description": null,
+  "release_date_on_eshop": "2015-04-30",
+  "product_code": "CTR-N-KPMZ",
+  "platform_name": "Nintendo 3DS 下載",
+  "region": "EU",
+  "genres": [
+    "Puzzle",
+    "RPG"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "rating_system": {
+    "name": "CGSRR",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Mild Fantasy Violence",
+    "Mild Suggestive Themes"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tid": "000400000012B600",
+  "uid": "50010000021953",
+  "name": "熱血魔法物語",
+  "formal_name": "熱血魔法物語",
+  "description": "虹色に輝くクリスタルタワーが深い黒雲に覆われ、光を失って数年がたった。\n<br>混乱が続いている中、“救世主が現れる”という伝説が突如として各地に広がり始めた。\n<br>混乱の波がようやく押しよせ始めた辺境の村に、1人の剣士がふらりと現れた。\n<br>彼の名は「クーニー･ヴァルフォード」。",
+  "release_date_on_eshop": "2014-04-30",
+  "product_code": "CTR-N-JN4J",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "JP",
+  "genres": [
+    "アクション",
+    "格闘",
+    "ロールプレイング"
+  ],
+  "features": [
+    "3D映像対応"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "12"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "このソフトウェアをダウンロードするには、現在の SD カードを、十分な空き容量のある互換性のある SDHC カードまたは microSDHC カードにアップグレードする必要がある場合があります。<br>ストレージ オプションの詳細については、support.nintendo.com にアクセスしてください。別売りです。",
+  "descriptors": [],
+  "publisher": "ARC SYSTEM WORKS",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B594A45",
+  "uid": "",
+  "name": "Jewel Adventures",
+  "formal_name": "Jewel Adventures",
+  "description": "",
+  "release_date_on_eshop": "",
+  "product_code": "TWL-N-KYJE",
+  "platform_name": "Nintendo DSiWare",
+  "region": "US",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es"
+  ],
+  "rating_system": {
+    "name": "",
+    "age": ""
+  },
+  "version": "v0.2.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Enjoy Gaming Ltd"
+}

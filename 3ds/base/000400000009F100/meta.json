@@ -1,0 +1,37 @@
+{
+  "tid": "000400000009F100",
+  "uid": "50010000013215",
+  "name": "Fire Emblem™: Awakening",
+  "formal_name": "Fire Emblem™: Awakening",
+  "description": "Turn-based combat comes alive like\n<br>never before on Nintendo 3DS! Fire\n<br>Emblem: Awakening continues the\n<br>traditions of the classic series while\n<br>enhancing the experience with 3D\n<br>visuals and making the strategic\n<br>gameplay more accessible for\n<br>newcomers. Players lead forces\n<br>across maps, fighting enemies and\n<br>achieving goals across a fantasy\n<br>world rich with character.",
+  "release_date_on_eshop": "2013-04-19",
+  "product_code": "CTR-P-AFEP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Strategy",
+    "RPG"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports Local Play",
+    "Supports StreetPass",
+    "Supports SpotPass",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "12"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Due to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n<br><br>\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.\n<br><br>\nIn-game content available for purchase using stored account funds.",
+  "descriptors": [],
+  "publisher": "Nintendo"
+}

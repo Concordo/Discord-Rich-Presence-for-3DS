@@ -1,0 +1,32 @@
+{
+  "tid": "0004000E000D5700",
+  "uid": "50010000024895",
+  "name": "Nintendo 3DS™ Guide: Louvre\n(German Version) Update",
+  "formal_name": "Nintendo 3DS™ Guide: Louvre\n(German Version) Update",
+  "description": "Für \"Nintendo 3DS Guide: Louvre\" ist\njetzt ein Update im Nintendo eShop\nverfügbar. Allen Kunden, die ein\nExemplar von \"Nintendo 3DS Guide:\nLouvre\" besitzen, wird empfohlen, das\nUpdate herunterzuladen.\n<br/><br/>\nUm die Software auf den neuesten\nStand zu bringen, starten Sie das\nSpiel bitte, während ihr Nintendo\n3DS- oder 2DS-System mit dem\nInternet verbunden ist! Rufen Sie dann\nauf dem Titelbildschirm die\nEinstellungen auf und wählen Sie\n\"Guide aktualisieren\" aus!\n<br/><br/>\nDas Update auf Version 1.1 enthält\nfolgende Verbesserungen:\n<br/><br/>\n• Ändert die Platzierung von\nAusstellungen, nachdem die\nRestaurierung der Nike von\nSamothrake abgeschlossen ist.\n<br/><br/>\n• Aktiviert den Rundgang der\nMeisterwerke im Museumsmodus.\n<br/><br/>\n• Fügt nach der Eröffnung des\nSully-Flügels neue Ausstellungen\nhinzu.\n<br/><br/>\n• Weitere Änderungen zur\nVerbesserung des Spielerlebnisses.\n<br/><br/>\nWir entschuldigen uns für etwaige\nUnannehmlichkeiten und empfehlen\ndas Herunterladen dieses Updates,\ndamit eine reibungslose Spielerfahrung\ngarantiert wird.",
+  "release_date_on_eshop": "2014-08-08",
+  "product_code": "CTR-U-AL8D",
+  "platform_name": "Update Data",
+  "region": "DE",
+  "genres": [
+    "Update-Daten"
+  ],
+  "features": [],
+  "languages": [
+    "de"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v1.3.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

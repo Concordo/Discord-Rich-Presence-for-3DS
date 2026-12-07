@@ -1,0 +1,36 @@
+{
+  "tid": "00040000000F0900",
+  "uid": "50010000014797",
+  "name": "Project Cross Zone",
+  "formal_name": "Project Cross Zone",
+  "description": null,
+  "release_date_on_eshop": "2013-06-26",
+  "product_code": "CTR-N-AXXY",
+  "platform_name": "Nintendo 3DS 下載",
+  "region": "EU",
+  "genres": [
+    "Simulation",
+    "RPG"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "rating_system": {
+    "name": "GRB",
+    "age": "15"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "NAMCO BANDAI Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

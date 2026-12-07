@@ -1,0 +1,35 @@
+{
+  "tid": "00040000000A7100",
+  "uid": "50010000012021",
+  "name": "Balloon Pop® Remix",
+  "formal_name": "Balloon Pop® Remix",
+  "description": "The ultimate popping puzzler is back!\nBalloon Pop™ Remix takes the classic\nBalloon Pop™ formula and turns it on\nits head! Use the stylus to draw lines\non the puzzle board and all the\nballoons in the line’s path will pop,\nleading into mesmerizing chain\nreactions! With a deep story mode,\n100+ stages in puzzle mode,\nexhilarating endless mode, and a\npick-up-and-play mini-games mode,\nthere is absolutely no shortage of\ndelightful content to pop through!",
+  "release_date_on_eshop": "2012-09-27",
+  "product_code": "CTR-N-JB9P",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Puzzle",
+    "Arcade"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "UFO Interactive Games",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "tid": "0004000000123700",
+  "uid": "50010000015213",
+  "name": "Chat-A-Lot",
+  "formal_name": "Chat-A-Lot",
+  "description": null,
+  "release_date_on_eshop": "2013-07-24",
+  "product_code": "CTR-N-JCTE",
+  "platform_name": "ニンテンドー3DSダウンロードソフト",
+  "region": "US",
+  "genres": [
+    "Communication",
+    "Lifestyle"
+  ],
+  "features": [
+    "Supports Internet Play",
+    "Displays 3D Visuals",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "M"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Teyon",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

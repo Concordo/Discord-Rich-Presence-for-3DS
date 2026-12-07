@@ -1,0 +1,39 @@
+{
+  "tid": "0004008C0015A700",
+  "uid": "50010000032876",
+  "name": "Puzzle & Dragons Z + Puzzle & Dragons Super Mario Bros. Edition(英文版)",
+  "formal_name": "Puzzle & Dragons Z + Puzzle & Dragons Super Mario Bros. Edition(英文版)",
+  "description": null,
+  "release_date_on_eshop": "2015-05-22",
+  "product_code": "CTR-N-AZGZ",
+  "platform_name": "Nintendo 3DS 下載",
+  "region": "KR",
+  "genres": [
+    "퍼즐",
+    "RPG"
+  ],
+  "features": [
+    "3D 영상 대응"
+  ],
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "rating_system": {
+    "name": "CGSRR",
+    "age": "6"
+  },
+  "version": "v0.1.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Mild Fantasy Violence",
+    "Mild Suggestive Themes"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

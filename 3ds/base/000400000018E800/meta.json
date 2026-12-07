@@ -1,0 +1,38 @@
+{
+  "tid": "000400000018E800",
+  "uid": "50010000040377",
+  "name": "BOXBOXBOY!™",
+  "formal_name": "BOXBOXBOY!™",
+  "description": "It’s time to think outside the box once again. Our boxy hero, Qbby, has a new power that lets him create TWO sets of boxes. He’ll put every box to use to survive perilous traps across more than 120 puzzling levels. Learn new tricks and box formations to get past obstacles like switches, spikes and even lasers! If you’ve played the critically-acclaimed first game, BOXBOY!, every costume earned can be carried over into BOXBOXBOY!",
+  "release_date_on_eshop": "2016-06-30",
+  "product_code": "CTR-N-KCAP",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Puzzle",
+    "Platformer"
+  ],
+  "features": [],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Title not playable before launch date. After pre-loading, it is non-refundable except to the extent required by law.  An Internet connection is required to receive the small update.\n<br><br>\nInternet access required for online features. For more info, go to support.nintendo.com\n<br><br>\nYou may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Mild Fantasy Violence"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

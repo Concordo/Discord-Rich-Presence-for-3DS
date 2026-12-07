@@ -1,0 +1,44 @@
+{
+  "tid": "0004000000072100",
+  "uid": "50010000007439",
+  "name": "Super Black Bass 3D",
+  "formal_name": "Super Black Bass 3D",
+  "description": "The latest work in the \"Super Black Bass\" series. Equipped with the \"Real Rod System,\" which is operated by tilting the Nintendo 3DS, you can enjoy powerful battles that feel like you're actually fishing. The game has two modes: ``Tournament Mode,'' where you aim to win the tournament, and ``Free Mode,'' where you can freely set the time, weather, etc. and enjoy fishing freely. In addition, it supports \"Internet ranking\" where you can compete based on the size of the bass you caught and your tournament results, allowing you to compete with players from all over the world.",
+  "release_date_on_eshop": "",
+  "product_code": "CTR-P-ASBP",
+  "platform_name": "ニンテンドー3DSカードソフト",
+  "region": "EU",
+  "genres": [
+    "Simulation"
+  ],
+  "features": [
+    "Supports Internet Play",
+    "Displays 3D Visuals",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.1.1",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Rising Star Games",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

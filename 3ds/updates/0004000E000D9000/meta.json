@@ -1,0 +1,41 @@
+{
+  "tid": "0004000E000D9000",
+  "uid": "50010000016313",
+  "name": "Mario & Luigi™:\nDream Team Bros. Update",
+  "formal_name": "Mario & Luigi™:\nDream Team Bros. Update",
+  "description": "An update for Mario & Luigi™:\nDream Team Bros. is\nnow available from Nintendo eShop.\nThis will update the software to\nVersion 1.1.\n<br/><br/>\n• Once the update has been\ndownloaded, it will be installed\nautomatically.\n<br/><br/>\nWe apologize for any inconvenience\ncaused, and recommend downloading\nthis update to ensure a smooth game\nexperience.",
+  "release_date_on_eshop": "2013-09-04",
+  "product_code": "CTR-U-AYMP",
+  "platform_name": "Update Data",
+  "region": "EU",
+  "genres": [
+    "Update Data"
+  ],
+  "features": [],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v1.1.0",
+  "disclaimer": "Updated data for Nintendo 3DS title Mario & Luigi™: Dream Team.\n<br><br>\nAfter the download, the icon for this data won't appear on the Nintendo 3DS HOME Menu. The data will instead appear in System Settings under Extra Data, so please don't delete it.\n<br><br>\nYou may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.\nVisit support.nintendo.com for information about storage options. Sold separately.\n",
+  "descriptors": [
+    "Mild Cartoon Violence"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

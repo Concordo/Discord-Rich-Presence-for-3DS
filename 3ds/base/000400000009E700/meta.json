@@ -1,0 +1,40 @@
+{
+  "tid": "000400000009E700",
+  "uid": "50010000014299",
+  "name": "Crash City Mayhem",
+  "formal_name": "Crash City Mayhem",
+  "description": "Experience high-octane driving thrills\nwith 'Crash City Mayhem'. Blaze your\nway through the city streets and crush\nan evil syndicate of terrorists!\n<br/><br/>\nDrive anywhere - rooftops, sewers,\ninside buildings, rail tracks and more!\nUse your driving skills to enter a\nworld of espionage and action.\n<br/><br/>\nDrive a huge variety of crazy vehicles\nincluding mopeds, supercars and\ntanks!\n<br/><br/>\nUnlock a stash of secret items and\nvehicle upgrades.",
+  "release_date_on_eshop": "2013-05-09",
+  "product_code": "CTR-P-AC2P",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Racing",
+    "Action",
+    "Arcade"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "12"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Due to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n<br><br>\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Ghostlight Ltd.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

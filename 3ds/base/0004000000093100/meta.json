@@ -1,0 +1,39 @@
+{
+  "tid": "0004000000093100",
+  "uid": "50010000010379",
+  "name": "Samurai Sword Destiny™",
+  "formal_name": "Samurai Sword Destiny™",
+  "description": "You control a deadly female samurai,\nAkane, with a single goal in mind: to\nfind and bring her missing elder\nbrother home. On Akane’s quest, she\nwill encounter deadly ambushes,\nstorm enemy castle rooftops, and\nsquare off against seemingly\nindomitable opponents. With the help\nof dozens of upgrades available to\nenhance her fighting abilities, Akane\njust might have a fighting chance\nagainst the forces that stand in her\npath!",
+  "release_date_on_eshop": "2012-06-14",
+  "product_code": "CTR-N-JSSP",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Action",
+    "Fighting"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "16"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Blood",
+    "Violence",
+    "Mild Language"
+  ],
+  "publisher": "UFO Interactive Games",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

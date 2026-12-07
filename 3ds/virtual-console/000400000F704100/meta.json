@@ -1,0 +1,36 @@
+{
+  "tid": "000400000F704100",
+  "uid": "50010000041176",
+  "name": "Street Fighter™ II Turbo:\nHyper Fighting",
+  "formal_name": "Street Fighter™ II Turbo:\n<br>Hyper Fighting",
+  "description": "Street Fighter™ II defined gaming in the 1990s by revolutionizing the fighting game genre. Street Fighter™ II Turbo: Hyper Fighting, regarded as one of the greatest games of all time, was the third and final release of the original Street Fighter II series.  The original eight world warriors are featured, along with playable boss characters Balrog, Sagat, and M. Bison.  The game offered enhanced gameplay speed and improved character balancing.",
+  "release_date_on_eshop": "2016-08-25",
+  "product_code": "KTR-N-UAZE",
+  "platform_name": "Super Nintendo",
+  "region": "US",
+  "genres": [
+    "Fighting"
+  ],
+  "features": [
+    "Enhanced for New 3DS"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "13"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Some features from the original game are not available in this version of the game.\n<br><br>\nYou may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Violence"
+  ],
+  "publisher": "CAPCOM",
+  "smdh": {
+    "flags": [
+      "SaveData",
+      "New3DS"
+    ]
+  }
+}

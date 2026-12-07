@@ -1,0 +1,33 @@
+{
+  "tid": "000480044B46524A",
+  "uid": "50010000003643",
+  "name": "フェラーリGT:エボリューション",
+  "formal_name": "フェラーリGT:エボリューション",
+  "description": null,
+  "release_date_on_eshop": "2013-04-10",
+  "product_code": "TWL-N-KFRJ",
+  "platform_name": "Nintendo DSiWare",
+  "region": "JP",
+  "genres": [
+    "レース",
+    "スポーツ"
+  ],
+  "features": [
+    "DSワイヤレスプレイ対応"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "nl"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "Gameloft"
+}

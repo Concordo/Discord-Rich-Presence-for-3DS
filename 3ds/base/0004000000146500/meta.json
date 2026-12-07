@@ -1,0 +1,37 @@
+{
+  "tid": "0004000000146500",
+  "uid": "50010000030996",
+  "name": "Mes Comptines",
+  "formal_name": "Mes Comptines",
+  "description": "Les vidéos musicales complètes Frolic divertissent les enfants tout en profitant d'un jeu simple mais addictif et en chantant alternativement ces airs pour enfants bien connus.\nCaractéristiques\n17 comptines célèbres avec des vidéoclips animés en 3D !\nToutes les chansons sont composées et chantées de manière unique par un chanteur professionnel\nChanter facilement avec les paroles de style karaoké\nAméliorer la coordination main-oreille de vos tout-petits grâce à un jeu simple\nDes œuvres d'art mignonnes et adaptées aux enfants\nComptines préférées des enfants\nL'alphabet\nAh les crocodiles \nFee-Fye le crapaud \nLe fermier dans son pré \nSavez-vous planter les choux ?\nJe suis un gramme de stram\nL'araignée Gypsy\nPomme de Reinette\nFrère Jacques\nPromenons-nous dans les bois\nLe vieux Mac Donald\nSur le pont d'Avignon\nElle descend de la montagne\nJ'aime la galette\nUne souris verte\n1, 2, 3 nous fers au bois\nMeunier, tu dors",
+  "release_date_on_eshop": "2015-02-26",
+  "product_code": "CTR-N-KCPF",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "FR",
+  "genres": [
+    "Éducation",
+    "Action",
+    "Musique",
+    "Autre"
+  ],
+  "features": [
+    "Affichage 3D"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Vous aurez peut-être besoin d'une carte SD ou SDHC compatible supplémentaire avec de l'espace disponible pour télécharger ce logiciel. Visitez support.nintendo.com pour plus d’informations sur les options de stockage. Vendu séparément.",
+  "descriptors": [],
+  "publisher": "RingZero Game Studio",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

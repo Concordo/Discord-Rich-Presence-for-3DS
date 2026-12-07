@@ -1,0 +1,41 @@
+{
+  "tid": "000400000008CA00",
+  "uid": "50010000013414",
+  "name": "Petz® Countryside",
+  "formal_name": "Petz® Countryside",
+  "description": "Live out exciting adventures in the\ncountryside village! Care for a wide\nvariety of dogs, cats and 6 exclusive\nexotic countryside animals such as a\npanda or a zebra.\n<br/><br/>\nExplore the countryside village and\ncomplete quests and fun activities with\nyour Petz.\n<br/><br/>\nExpand your village, welcome new\npets and unlock new buildings like the\nexotic petting park.",
+  "release_date_on_eshop": "2014-11-06",
+  "product_code": "CTR-P-APOP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Simulation",
+    "Adventure"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports Local Play",
+    "Supports StreetPass"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Due to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n<br><br>\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Ubisoft Entertainment",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

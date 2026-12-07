@@ -1,0 +1,40 @@
+{
+  "tid": "0004000000168100",
+  "uid": "50010000039279",
+  "name": "LEGO® Marvel Avengers",
+  "formal_name": "LEGO® Marvel Avengers",
+  "description": "Les Vengeurs se rassemblent ! Le best-seller\nFranchise de jeux vidéo LEGO® Marvel\nrevient avec un nouveau film plein d'action,\nAventure de super héros. Rejoignez le \nL'équipe LEGO® Marvel's Avengers et\ndécouvrez la première console\njeu vidéo mettant en scène des personnages et\ndes intrigues du\nfilm acclamé par la critique Marvel's The\nAvengers, la suite à succès\nMarvel's Avengers : L'ère d'Ultron, et\nplus. Incarnez le plus puissant\nDes super-héros dans leur quête pour sauver\nle monde.",
+  "release_date_on_eshop": "2016-01-29",
+  "product_code": "CTR-P-ALEP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "FR",
+  "genres": [
+    "Action",
+    "Aventure"
+  ],
+  "features": [
+    "Affichage 3D"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it",
+    "nl"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "* Le jeu contient\nVoix off anglaise.",
+  "descriptors": [],
+  "publisher": "WB Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "tid": "000400000005ED00",
+  "uid": "50010000007882",
+  "name": "Cooking Mama 4",
+  "formal_name": "Cooking Mama 4",
+  "description": "Mama is cooking up a storm - for the\nfirst time in 3D!\n<br/><br/>\n- Decorate Mama's kitchen and\ncustomise your utensils!<br/>\n- 4 player wireless challenge mode<br/>\n- Over 200 new minigames<br/>\n- Tilt your Nintendo 3DS™ and cook\nin a whole new way!",
+  "release_date_on_eshop": "2014-01-09",
+  "product_code": "CTR-P-ACQP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "EU",
+  "genres": [
+    "Arcade",
+    "Lifestyle",
+    "Other"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports Download Play"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.1.0",
+  "disclaimer": "Please use Parental Controls to restrict 3D access for children 6 and under.\n<br><br>\nDue to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or \n“Download Later” to download the game when the system enters “sleep mode.”\n<br><br>\nYou may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.\n",
+  "descriptors": [],
+  "publisher": "505 Games",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

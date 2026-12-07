@@ -1,0 +1,34 @@
+{
+  "tid": "00040000000F8A00",
+  "uid": "50010000026540",
+  "name": "Gargoyle's Quest II: The Demon Darkness",
+  "formal_name": "Gargoyle's Quest II: The Demon Darkness",
+  "description": "Firebrand the gargoyle returns in this\nNES™ prequel to the gothic\nGame Boy™ hit. As a young\ndemon-in-training, Firebrand is\nentrusted to defeat an evil, dark light\nthat threatens his home.\n<br/><br/>\nPart platformer, part role-playing\ngame, Gargoyle’s Quest II features\noverhead map-style adventure\nelements and side-scrolling action\nelements. Increase Firebrand’s abilities\nas you progress; improving your\nflying, jumping and magic power.\nExplore the realm, collect items and\nbattle bosses, and vanquish the\nultimate evil!",
+  "release_date_on_eshop": "2014-10-30",
+  "product_code": "CTR-N-TDNP",
+  "platform_name": "NES",
+  "region": "EU",
+  "genres": [
+    "Adventure",
+    "Platformer"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "7"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Mild Fantasy Violence"
+  ],
+  "publisher": "CAPCOM",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

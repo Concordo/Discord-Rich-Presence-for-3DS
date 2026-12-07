@@ -1,0 +1,32 @@
+{
+  "tid": "000400000009DF00",
+  "uid": "50010000013136",
+  "name": "Dig Dug",
+  "formal_name": "Dig Dug",
+  "description": "Get on down with Dig Dug, and wage\nunderground war with your trusty\npump! Vanquish persistent Pookas and\nfiery Fygars to clear each stage.\n<br/><br/>\nDefeat enemies by inflating them with\nair or by dropping rocks on them from\nabove. Earn bonus points by\ncollecting fruit or defeating\ndeep-dwelling foes.\n<br/><br/>\nThis classic game blends old-school\narcade action with strategy; try to\nlure multiple enemies into position and\nsatisfyingly squash them with a single\nrock!",
+  "release_date_on_eshop": "2013-04-18",
+  "product_code": "CTR-N-TA9P",
+  "platform_name": "NES",
+  "region": "EU",
+  "genres": [
+    "Arcade",
+    "Action"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "NAMCO BANDAI Games Europe",
+  "smdh": {
+    "flags": [
+      "SaveData"
+    ]
+  }
+}

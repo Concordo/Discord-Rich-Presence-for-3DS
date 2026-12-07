@@ -1,0 +1,31 @@
+{
+  "tid": "000480044B434D4A",
+  "uid": "50010000001741",
+  "name": "チビしょうねんの まほうだいぼうけん",
+  "formal_name": "チビしょうねんの まほうだいぼうけん",
+  "description": null,
+  "release_date_on_eshop": "2009-11-23",
+  "product_code": "TWL-N-KCMJ",
+  "platform_name": "Nintendo DSiWare",
+  "region": "JP",
+  "genres": [
+    "アクション",
+    "アドベンチャー"
+  ],
+  "features": [],
+  "languages": [
+    "en",
+    "fr",
+    "es"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Mild Cartoon Violence"
+  ],
+  "publisher": "Gameloft"
+}

@@ -1,0 +1,41 @@
+{
+  "tid": "0004000000124500",
+  "uid": "50010000024335",
+  "name": "LEGO® Ninjago™: Nindroids™ ",
+  "formal_name": "LEGO® Ninjago™: Nindroids™ ",
+  "description": "Der äußerst beliebte LEGO® Ninjago™\nVideospiel-Franchise ist zurück mit\nMitreißende Action und Abenteuer!\nBasierend auf den ersten fünf neuen Folgen von\ndie Zeichentrickserie „LEGO\nNinjago Rebooted“ werden die Spieler kämpfen\nund verteidige die neue Ninjago-Stadt\nwo die Ninjas einer technologischen Herausforderung gegenüberstehen\nBedrohung durch den bösen Overlord und seine\nRoboterarmee von Nindroiden. Mit Swift\nCombo-Angriffe, einzigartige Kampfbewegungen,\nSpezialwaffen und neue Fahrzeuge, die\nNinjas müssen mit aller Kraft kämpfen\num Ninjago zu retten.",
+  "release_date_on_eshop": "2014-07-29",
+  "product_code": "CTR-N-BLNE",
+  "platform_name": "Nintendo 3DS Retail/Download",
+  "region": "DE",
+  "genres": [
+    "Aktion",
+    "Abenteuer",
+    "Puzzle"
+  ],
+  "features": [
+    "3D-Darstellung wird verwendet"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "pt"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "* Spiel enthält\nEnglischer Voice-Over.",
+  "descriptors": [
+    "Cartoon Violence"
+  ],
+  "publisher": "WB Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

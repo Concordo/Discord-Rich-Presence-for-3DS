@@ -1,0 +1,32 @@
+{
+  "tid": "000480044B35394B",
+  "uid": "50010000000941",
+  "name": "Syutingseutom",
+  "formal_name": "Syutingseutom",
+  "description": null,
+  "release_date_on_eshop": "2010-05-24",
+  "product_code": "TWL-N-K59K",
+  "platform_name": "Nintendo DSiWare",
+  "region": "KR",
+  "genres": [
+    "액션",
+    "슈팅"
+  ],
+  "features": [
+    "WIFI",
+    "ネットワーク対応"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Fantasy Violence"
+  ],
+  "publisher": "Nintendo"
+}

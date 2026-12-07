@@ -1,0 +1,24 @@
+{
+  "tid": "000480044B4E4145",
+  "uid": "50010000009683",
+  "name": "Petit Computer",
+  "formal_name": "Petit Computer",
+  "description": null,
+  "release_date_on_eshop": "2012-03-14",
+  "product_code": "TWL-N-KNAE",
+  "platform_name": "ニンテンドーDSiウェア",
+  "region": "US",
+  "genres": [],
+  "features": [],
+  "languages": [
+    "ja"
+  ],
+  "rating_system": {
+    "name": "CERO",
+    "age": "0"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [],
+  "publisher": "スマイルブーム"
+}

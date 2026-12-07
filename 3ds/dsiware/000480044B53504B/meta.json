@@ -1,0 +1,29 @@
+{
+  "tid": "000480044B53504B",
+  "uid": "50010000003781",
+  "name": "Deonjyeoseo Ssok! Yuryeong Toechi",
+  "formal_name": "Deonjyeoseo Ssok! Yuryeong Toechi",
+  "description": null,
+  "release_date_on_eshop": "2010-02-15",
+  "product_code": "TWL-N-KSPK",
+  "platform_name": "Nintendo DSiWare",
+  "region": "KR",
+  "genres": [
+    "액션",
+    "퍼즐"
+  ],
+  "features": [],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "6"
+  },
+  "version": "v0.0.0",
+  "disclaimer": null,
+  "descriptors": [
+    "Mild Cartoon Violence"
+  ],
+  "publisher": "Nintendo"
+}

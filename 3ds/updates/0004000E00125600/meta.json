@@ -1,0 +1,46 @@
+{
+  "tid": "0004000E00125600",
+  "uid": "50010000031355",
+  "name": "The Legend of Zelda™:\nMajora's Mask 3D: Update",
+  "formal_name": "The Legend of Zelda™:\nMajora's Mask 3D: Update",
+  "description": "An update for The Legend of Zelda™:\nMajora's Mask 3D is now available\nfrom Nintendo eShop.\n<br/><br/>\nAll customers who own a copy of\n“The Legend of Zelda™: Majora's\nMask 3D” should download the\nupdate.\n<br/><br/>\nThis will update the software to\nVersion 1.1 with the following\namendments:\n<br/><br/>\n- Various bugs have been fixed in\norder to provide a smoother gaming\nexperience.",
+  "release_date_on_eshop": "2015-02-27",
+  "product_code": "CTR-U-AJRP",
+  "platform_name": "Update Data",
+  "region": "EU",
+  "genres": [
+    "Other"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "12"
+  },
+  "version": "v1.1.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.\nVisit support.nintendo.com for information about storage options. Sold separately.\n",
+  "descriptors": [
+    "Animated Blood",
+    "Fantasy Violence",
+    "Suggestive Themes"
+  ],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

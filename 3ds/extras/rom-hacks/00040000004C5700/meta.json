@@ -1,0 +1,48 @@
+{
+  "tid": "00040000004C5700",
+  "uid": "50010000041873",
+  "name": "Animal Crossing™: New Leaf - \nWelcome amiibo",
+  "formal_name": "Animal Crossing™: New Leaf - \n<br>Welcome amiibo",
+  "description": "Please note: If you already own \"Animal Crossing: New Leaf\", you can update your game to \"Animal Crossing: New Leaf - Welcome amiibo\" with the free update downloadable via eShop.\n<br>\n<br>An exciting new life awaits you in\n<br>Animal Crossing: New Leaf!\n<br>\n<br>Have you ever wanted a new home, a\n<br>new job, a new life? There's one\n<br>waiting for you in Animal Crossing:\n<br>New Leaf! Move to a new town and\n<br>become mayor, then live life at your\n<br>own pace; make new friends, have all\n<br>kinds of experiences and create the\n<br>town of your dreams!\n<br>\n<br>Supports 4 Players online and 4 Players via Local Play.\n<br>\n<br>Visit amiibo.nintendo.eu for compatible amiibo™ and the latest information. To use amiibo on Nintendo 3DS, Nintendo 3DS XL and Nintendo 2DS systems a Nintendo 3DS NFC Reader/Writer is required.",
+  "release_date_on_eshop": "2016-11-25",
+  "product_code": "CTR-P-EAAP",
+  "platform_name": "Nintendo 3DS (Card/Download)",
+  "region": "FREE",
+  "genres": [
+    "Simulation"
+  ],
+  "features": [
+    "Supports Internet Play",
+    "Displays 3D Visuals",
+    "Supports Local Play",
+    "Supports StreetPass",
+    "Supports SpotPass",
+    "Mii",
+    "Nintendo Network",
+    "amiibo"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "it"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.1.1",
+  "disclaimer": "Due to the size of this game, it may take longer to download the digital version of this title when compared to other Nintendo eShop games. At the time of purchase you can choose either “Download Now” to begin to download the game immediately or<br>“Download Later” to download the game when the system enters “Sleep Mode.”\n<br><br>\nYou may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.<br>Visit support.nintendo.com for information about storage options. Sold separately.\n<br><br>\namiibo™ compatible game (software update may be required). Wii U and New Nintendo 3DS™ XL systems have built-in amiibo support; other systems in the Nintendo 3DS family require a peripheral device (available 2015; sold separately). Compatibility and functionality of amiibo figures may vary per game. Visit http://www.nintendo.com/amiibo/compatibility/ for specific details on how each amiibo works. amiibo sold separately.",
+  "descriptors": [
+    "Comic Mischief",
+    "Online Interactions Not Rated by the ESRB"
+  ],
+  "publisher": "Kyusetzu",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

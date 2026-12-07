@@ -1,0 +1,46 @@
+{
+  "tid": "0004000000054900",
+  "uid": "50010000010526",
+  "name": "Mario & Sonic at the London 2012 Olympic Games",
+  "formal_name": "Mario & Sonic at the London 2012 Olympic Games",
+  "description": "Distribution of this software ended on Monday, March 31, 2014.<br>\n<br>----------------------------------------------<br>\n<br>Set at the 2012 Summer Olympics in London, Mario, Sonic, and their friends will take on official Olympic events.<br>Contains 57 types of events that can be easily played using the unique control method unique to Nintendo 3DS, allowing you to enjoy a variety of events at a fast pace.<br>Also, if you bring your own console, up to 4 people can play all events together with just one software.",
+  "release_date_on_eshop": "2012-11-01",
+  "product_code": "CTR-P-ACMP",
+  "platform_name": "닌텐도 3DS 패키지",
+  "region": "EU",
+  "genres": [
+    "Sports"
+  ],
+  "features": [
+    "Displays 3D Visuals",
+    "Supports Local Play",
+    "Supports Download Play",
+    "Mii",
+    "Nintendo Network"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v1.1.0",
+  "disclaimer": "Expulsion: Mario and Sonic London Olympics™\nMutual: Nintendo of Korea Co., Ltd.\nUsage grade: All users\nClassification number: CC-NV-120321-004\nGrade classification date: 2012.03.21.\nProduction/distribution business declaration number: 2006000019",
+  "descriptors": [],
+  "publisher": "SEGA",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

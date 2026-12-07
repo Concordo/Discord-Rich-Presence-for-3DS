@@ -1,0 +1,48 @@
+{
+  "tid": "0004000E00162000",
+  "uid": "50010000039419",
+  "name": "Project X Zone 2: Update",
+  "formal_name": "Project X Zone 2: Update",
+  "description": "This patch fixes some bugs and\nameliorates the experience for\nthe players.",
+  "release_date_on_eshop": "2016-02-11",
+  "product_code": "CTR-U-BX2P",
+  "platform_name": "Update Data",
+  "region": "EU",
+  "genres": [
+    "Other"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "es",
+    "nl",
+    "pt",
+    "ru"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "12"
+  },
+  "version": "v1.1.0",
+  "disclaimer": "You may need to upgrade your current SD Card to a compatible SDHC Card or microSDHC Card with enough available space to download this software.\nVisit support.nintendo.com for information about storage options. Sold separately.\n",
+  "descriptors": [
+    "Fantasy Violence",
+    "Language",
+    "Mild Blood",
+    "Partial Nudity",
+    "Suggestive Themes"
+  ],
+  "publisher": "BANDAI NAMCO Entertainment",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

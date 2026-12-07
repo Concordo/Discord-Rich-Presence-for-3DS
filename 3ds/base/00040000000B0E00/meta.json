@@ -1,0 +1,36 @@
+{
+  "tid": "00040000000B0E00",
+  "uid": "50010000011980",
+  "name": "Dot Runner: Complete Edition",
+  "formal_name": "Dot Runner: Complete Edition",
+  "description": "What was sold in Japan as the\nNintendo 3DS™ downloadable title\n\"Dot Eater\" has now been revamped\nfor the overseas market with\nadditional volume and the new name\nof \"Dot Runner: Complete Edition.\"\n50 new stages have been added for\nan impressive total of 100 stages of\ncontent.<br>\n<br>\nWith war raging, can BOLT defeat the\nboss of the Yakkini-ku Corps, Chop\nSuey?",
+  "release_date_on_eshop": "2012-09-20",
+  "product_code": "CTR-N-JDNP",
+  "platform_name": "Nintendo 3DS (Download)",
+  "region": "EU",
+  "genres": [
+    "Action"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "12"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [
+    "Fantasy Violence"
+  ],
+  "publisher": "INTENSE",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

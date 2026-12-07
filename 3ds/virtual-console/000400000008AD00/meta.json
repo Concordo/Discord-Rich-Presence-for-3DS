@@ -1,0 +1,34 @@
+{
+  "tid": "000400000008AD00",
+  "uid": "50010000010546",
+  "name": "Kirby's Star Stacker",
+  "formal_name": "Kirby's Star Stacker",
+  "description": "Join Kirby in this action-packed\npuzzle game, as he teams up with his\nfriends Rick, Kine and Coo to stack\nfalling stars.<br>\n<br>\nAs friend blocks and star blocks rain\ndown randomly from the top of the\nscreen, you must arrange the star\nblocks between identical friend blocks\nto remove them.<br>\n<br>\nYou'll need quick reflexes and\nstrategic thinking to outwit King\nDedede who's out to stop you.<br>\n<br>\nAs well as the main game mode you\ncan also pit your wits against the\nChallenge Mode and Time Attack\nMode. Let's get stacking!",
+  "release_date_on_eshop": "2012-08-30",
+  "product_code": "CTR-N-RBYP",
+  "platform_name": "Game Boy",
+  "region": "EU",
+  "genres": [
+    "Puzzle"
+  ],
+  "features": [
+    "Displays 3D Visuals"
+  ],
+  "languages": [
+    "en"
+  ],
+  "rating_system": {
+    "name": "PEGI",
+    "age": "3"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "You may need an additional compatible SD card or SDHC card with available space to download this software. Visit support.nintendo.com for information about storage options. Sold separately.",
+  "descriptors": [],
+  "publisher": "Nintendo",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "tid": "0004000000159D00",
+  "uid": "50010000034275",
+  "name": "LEGO® Jurassic World™ ",
+  "formal_name": "LEGO® Jurassic World™ ",
+  "description": "LEGO Jurassic World™ Jurassic World è il primo videogioco che permette ai giocatori di vivere tutti e quattro i film di Jurassic Park nella divertente forma LEGO.<br><br>Rivivi i momenti chiave di tutti e quattro i film Jurassic: Un'avventura da 65 milioni di anni, ora sotto forma di divertenti classici mattoncini LEGO!<br><br>Scatena il caos nei panni di un dinosauro LEGO: scegli tra 20 dinosauri, tra cui il simpatico Triceratops, il mortale Raptor, il feroce Compsognath, Compy e persino il potente T-Rex.<br><br>Personalizza la tua collezione di dinosauri: raccogli l'ambra LEGO e sperimenta con il DNA per creare dinosauri completamente originali, come il Dilophosaurus Rex.<br><br>Crea una popolazione di dinosauri ed esplora Isla Nubla e Isla Sorna: posiziona le tue creazioni di dinosauri uniche nei prati mentre completi speciali missioni di gioco libero.",
+  "release_date_on_eshop": "2015-06-12",
+  "product_code": "CTR-N-BLJE",
+  "platform_name": "Nintendo 3DS Retail/Download",
+  "region": "IT",
+  "genres": [
+    "Azione",
+    "Avventura"
+  ],
+  "features": [
+    "Visualizzazione effetti visivi 3D"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "es",
+    "pt"
+  ],
+  "rating_system": {
+    "name": "ESRB",
+    "age": "10"
+  },
+  "version": "v0.0.0",
+  "disclaimer": "Il download della versione digitale di questo gioco potrebbe richiedere più tempo rispetto ad altri giochi presenti nel Nintendo eShop. Al momento dell'acquisto potrai scegliere tra “Scarica adesso” per scaricare subito il gioco oppure “Scarica più tardi” per scaricare il gioco quando la console entra in modalità di riposo.<br><br>Potrebbe essere necessario sostituire la scheda SD corrente con una scheda SDHC o microSDHC con spazio disponibile sufficiente per scaricare questo software.\nVisita support.nintendo.com per informazioni sulle opzioni di archiviazione.",
+  "descriptors": [
+    "Cartoon Violence",
+    "Crude Humor"
+  ],
+  "publisher": "WB Games Inc.",
+  "smdh": {
+    "flags": [
+      "Allow3D",
+      "SaveData"
+    ]
+  }
+}
